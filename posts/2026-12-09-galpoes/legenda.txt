@@ -1,0 +1,11 @@
+Com a reforma tributária, o imposto sobre mercadorias passa a ficar no estado onde elas são consumidas. Santa Catarina tem 8,9% dos empregos em armazéns do Brasil e 4,7% da economia do país.
+
+Criamos uma conta simples, o peso logístico: a parte de cada estado nos empregos em armazéns dividida pela parte dele na economia. Acima de 1, o estado tem mais armazém do que o tamanho da sua economia sugere.
+
+Santa Catarina lidera (1,92), seguida por Amazonas (1,45), Mato Grosso (1,36) e São Paulo (1,34). Nove estados ficam acima de 1.
+
+Por que isso importa agora: hoje, parte do ICMS fica no estado de onde a mercadoria sai. A transição vai de 2029 a 2032, e o ICMS acaba em 2033.
+
+Mande para quem decide onde fica o seu estoque.
+
+Fonte: MTE, RAIS 2025 (empregos formais em 31/12 em armazéns gerais e depósitos de mercadorias para terceiros); IBGE, Contas Regionais 2024 (valor adicionado). Elaboração: Astat.
