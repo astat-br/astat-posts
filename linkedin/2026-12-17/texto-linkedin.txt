@@ -1,0 +1,11 @@
+Vitória é a cidade grande mais fácil de percorrer a pé no Brasil. Curitiba vem logo atrás, e Ribeirão Preto fecha o pódio.
+
+Este é o Índice Astat Nº 001, de caminhabilidade. Ele compara as 27 capitais e outras 20 cidades com 500 mil habitantes ou mais, com seis perguntas sobre a rua de cada casa: calçada, acessibilidade, ônibus, tamanho das quadras, árvores e comércio, escola e saúde perto.
+
+Nenhuma cidade é boa em tudo. Fortaleza e Recife estão entre as três com quadras mais curtas, mas no terço de baixo em acessibilidade. Brasília é a 15ª em calçada e a 43ª em desenho da rua, e fica em 29º no geral.
+
+Para quem cuida da cidade, os dados separam dois tipos de problema. Rampa, calçada livre e árvore se resolvem com obra na rua. Quadra curta e comércio perto dependem do plano da cidade.
+
+O estudo completo e os dados por cidade e por setor censitário: astat.com.br/indice-001
+
+Como medimos: 13 indicadores do Censo 2022 (características do entorno dos domicílios) e 30,8 milhões de endereços do CNEFE, em 104 mil setores censitários, em seis dimensões de mesmo peso. A escala é relativa: compara as 47 cidades entre si. Por isso, posição e não nota. Não mede relevo, segurança, iluminação nem a qualidade da calçada. Elaboração: Astat.
