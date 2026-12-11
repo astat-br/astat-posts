@@ -8,6 +8,8 @@ Nenhuma cidade é boa em tudo. Fortaleza e Recife estão entre as três com quad
 
 A escala é relativa: compara as 47 cidades entre si. Por isso falamos em posição, não em nota.
 
+Limite: o Censo registra se a rua tem calçada, rampa ou árvore, não a qualidade delas, e os dados são de 2022.
+
 O estudo completo e os dados por cidade e por setor censitário estão no link da bio.
 
 Fonte: IBGE, Censo 2022 (características do entorno dos domicílios) e CNEFE. Elaboração: Astat.
