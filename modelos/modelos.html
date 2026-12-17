@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:SG;src:url(file:///root/.fonts/SchibstedGrotesk.ttf);font-weight:400 900}
+@font-face{font-family:SM;src:url(file:///root/.fonts/SpaceMono-Bold.ttf);font-weight:700}
+@font-face{font-family:SM;src:url(file:///root/.fonts/SpaceMono-Regular.ttf);font-weight:400}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#333}
+.m{width:1080px;height:1350px;position:relative;overflow:hidden;font-family:SG;color:#141414}
+.hd{position:absolute;left:80px;right:80px;top:70px;display:flex;justify-content:space-between;align-items:center}
+.lg{display:flex;align-items:center;gap:16px;font:700 26px SM;letter-spacing:.18em}
+.pl{font:700 20px SM;letter-spacing:.05em;padding:7px 18px;border-radius:30px;border:2.5px solid currentColor}
+.k{font:700 22px SM;letter-spacing:.06em;text-transform:uppercase}
+.ft{position:absolute;left:80px;right:80px;bottom:60px;display:flex;justify-content:space-between;align-items:flex-end;font:400 17px/1.4 SM}
+.cv{font:700 19px SM;letter-spacing:.04em;white-space:nowrap}
+h1{font-weight:800;letter-spacing:-.04em;line-height:.98}
+.tag{position:absolute;left:80px;top:1350px}
+.lab{position:absolute;right:24px;bottom:-60px}
+</style></head><body>
+
+<!-- 1 NÚMERO GIGANTE -->
+<div class="m" id="m1" style="background:#fff;color:#14245E">
+  <div class="hd" data-c="#14245E" data-p="PLANO DE SAÚDE"></div>
+  <div style="position:absolute;left:62px;top:170px;font-weight:900;font-size:640px;line-height:.85;letter-spacing:-.08em;color:#1C3AA9">41</div>
+  <div style="position:absolute;left:80px;top:760px;right:80px">
+    <h1 style="font-size:72px">de cada 100 moradores de São Paulo têm plano de saúde.</h1>
+    <p style="font-weight:500;font-size:34px;margin-top:22px">Em Roraima, 4. Veja o seu estado.</p>
+  </div>
+  <div class="ft"><span>Fonte: ANS e IBGE, set/2026. Elaboração: Astat.</span><span class="cv">SALVA PARA COMPARAR →</span></div>
+</div>
+
+<!-- 2 FOTO DUOTOM + NÚMERO -->
+<div class="m" id="m2" style="background:#14245E url(aerial_duo_navy.jpg) center/cover;color:#fff">
+  <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,16,48,.35) 0%,rgba(10,16,48,0) 30%,rgba(10,16,48,.85) 62%,rgba(10,16,48,.95) 100%)"></div>
+  <div class="hd" data-c="#fff" data-p="TRANSPORTE"></div>
+  <div style="position:absolute;left:80px;right:80px;top:700px">
+    <div style="font-weight:800;font-size:230px;line-height:.85;letter-spacing:-.06em;color:#F9B21B">45<span style="font-size:90px;letter-spacing:-.03em;color:#fff"> de 100</span></div>
+    <h1 style="font-size:60px;margin-top:20px">em Salvador vão de ônibus para o trabalho.</h1>
+  </div>
+  <div class="ft"><span>Fonte: IBGE, Censo 2022. Elaboração: Astat.</span><span class="cv">MANDA PARA QUEM MORA LÁ →</span></div>
+</div>
+
+<!-- 3 PERGUNTA / QUIZ -->
+<div class="m" id="m3" style="background:#141414;color:#fff">
+  <div class="hd" data-c="#fff" data-p="NASCIMENTOS"></div>
+  <div style="position:absolute;left:80px;right:80px;top:230px">
+    <div class="k" style="color:#F9B21B">Chuta antes de arrastar</div>
+    <h1 style="font-size:84px;margin-top:26px">Em quantos estados nasceram mais bebês em 2025 do que em 2024?</h1>
+  </div>
+  <div style="position:absolute;left:80px;right:80px;top:820px;display:grid;grid-template-columns:repeat(3,1fr);gap:22px">
+    <div style="border:3px solid #fff;border-radius:22px;height:230px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:120px;letter-spacing:-.04em">7</div>
+    <div style="border:3px solid #fff;border-radius:22px;height:230px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:120px;letter-spacing:-.04em">16</div>
+    <div style="border:3px solid #fff;border-radius:22px;height:230px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:120px;letter-spacing:-.04em">26</div>
+  </div>
+  <div class="ft"><span>Fonte: a do post. Elaboração: Astat.</span><span class="cv" style="color:#F9B21B">RESPOSTA NA PRÓXIMA →</span></div>
+</div>
+
+<!-- 4 MAPA DE QUADRADINHOS -->
+<div class="m" id="m4" style="background:#A9D3F0;color:#14245E">
+  <div class="hd" data-c="#14245E" data-p="ÍNDICE Nº 001"></div>
+  <div style="position:absolute;left:80px;right:80px;top:180px">
+    <h1 style="font-size:66px">São Paulo tem 9 das 47 cidades do Índice. Dois terços dos estados têm uma só.</h1>
+  </div>
+  <div id="tiles" style="position:absolute;left:160px;top:520px;width:760px;height:700px"></div>
+  <div class="ft"><span>Cidades do Índice Astat Nº 001 por estado. Elaboração: Astat.</span><span class="cv">ACHE O SEU ESTADO →</span></div>
+</div>
+
+<!-- 5 RANKING -->
+<div class="m" id="m5" style="background:#F9B21B;color:#14245E">
+  <div class="hd" data-c="#14245E" data-p="ÍNDICE Nº 001"></div>
+  <div style="position:absolute;left:80px;right:80px;top:180px">
+    <div class="k">Mais fáceis de percorrer a pé</div>
+    <h1 style="font-size:78px;margin-top:18px">As 5 primeiras entre 47 cidades grandes.</h1>
+  </div>
+  <div id="rank5" style="position:absolute;left:80px;right:80px;top:520px"></div>
+  <div class="ft"><span>Fonte: IBGE, Censo 2022 e CNEFE. Elaboração: Astat.</span><span class="cv">COMENTA A SUA POSIÇÃO →</span></div>
+</div>
+
+<!-- 6 PARECE, MAS NÃO É -->
+<div class="m" id="m6" style="background:#fff;color:#141414">
+  <div class="hd" data-c="#141414" data-p="ÍNDICE Nº 001"></div>
+  <div style="position:absolute;left:80px;right:80px;top:200px">
+    <div class="k" style="color:#C0272D">Parece</div>
+    <h1 style="font-size:70px;margin-top:14px;color:#9a9a9a;text-decoration:line-through;text-decoration-thickness:6px">A cidade mais caminhável tem a melhor calçada.</h1>
+    <div class="k" style="color:#005F73;margin-top:80px">O dado</div>
+    <h1 style="font-size:84px;margin-top:14px">Vitória é a 1ª no geral e a 24ª em calçada.</h1>
+    <p style="font-weight:500;font-size:34px;margin-top:26px;color:#333">Ela é a 1ª em desenho viário, a dimensão das quadras curtas.</p>
+  </div>
+  <div class="ft"><span>Fonte: IBGE, Censo 2022 e CNEFE. Elaboração: Astat.</span><span class="cv">ARRASTA →</span></div>
+</div>
+
+<!-- 7 INCLINAÇÃO (ANTES E DEPOIS) -->
+<div class="m" id="m7" style="background:#141414;color:#fff">
+  <div class="hd" data-c="#fff" data-p="MEGA DA VIRADA"></div>
+  <div style="position:absolute;left:80px;right:80px;top:180px">
+    <div class="k" style="color:#F9B21B">Prêmio estimado</div>
+    <h1 style="font-size:76px;margin-top:18px">O prêmio passou de R$ 1 bilhão.</h1>
+  </div>
+  <svg style="position:absolute;left:80px;top:470px" width="920" height="700" viewBox="0 0 920 700">
+    <line x1="120" y1="40" x2="120" y2="620" stroke="#444" stroke-width="2"/><line x1="460" y1="40" x2="460" y2="620" stroke="#444" stroke-width="2"/><line x1="800" y1="40" x2="800" y2="620" stroke="#444" stroke-width="2"/>
+    <polyline points="120,560 460,532 800,120" fill="none" stroke="#F9B21B" stroke-width="10" stroke-linejoin="round"/>
+    <circle cx="120" cy="560" r="16" fill="#fff"/><circle cx="460" cy="532" r="16" fill="#fff"/><circle cx="800" cy="120" r="22" fill="#F9B21B"/>
+    <text x="120" y="510" fill="#fff" font-family="SG" font-weight="700" font-size="40" text-anchor="middle">R$ 589 mi</text>
+    <text x="460" y="590" fill="#fff" font-family="SG" font-weight="700" font-size="40" text-anchor="middle">R$ 636 mi</text>
+    <text x="800" y="70" fill="#F9B21B" font-family="SG" font-weight="800" font-size="52" text-anchor="middle">R$ 1,09 bi</text>
+    <text x="120" y="670" fill="#bbb" font-family="SM" font-weight="700" font-size="24" text-anchor="middle">2023</text>
+    <text x="460" y="670" fill="#bbb" font-family="SM" font-weight="700" font-size="24" text-anchor="middle">2024</text>
+    <text x="800" y="670" fill="#bbb" font-family="SM" font-weight="700" font-size="24" text-anchor="middle">2025</text>
+  </svg>
+  <div class="ft"><span>Fonte: Caixa. Valores nominais. Elaboração: Astat.</span><span class="cv" style="color:#F9B21B">VEJA A CHANCE →</span></div>
+</div>
+
+<!-- 8 GRÁFICOS PEQUENOS REPETIDOS -->
+<div class="m" id="m8" style="background:#005F73;color:#fff">
+  <div class="hd" data-c="#fff" data-p="ÍNDICE Nº 001"></div>
+  <div style="position:absolute;left:80px;right:80px;top:180px">
+    <h1 style="font-size:70px">As três primeiras não chegam ao topo pelo mesmo caminho.</h1>
+  </div>
+  <div id="sm" style="position:absolute;left:80px;right:80px;top:500px;display:grid;grid-template-columns:repeat(3,1fr);gap:30px"></div>
+  <div class="ft"><span>Posição em cada dimensão, entre 47 cidades. IBGE e CNEFE. Elaboração: Astat.</span><span class="cv">ARRASTA →</span></div>
+</div>
+
+<!-- 9 LINHA DO TEMPO -->
+<div class="m" id="m9" style="background:#F6BE98;color:#6E1A24">
+  <div class="hd" data-c="#6E1A24" data-p="LINHA DO TEMPO"></div>
+  <div style="position:absolute;left:80px;right:80px;top:180px">
+    <div class="k">Como chegamos aqui</div>
+    <h1 style="font-size:76px;margin-top:18px">Três anos de prêmio da Mega da Virada.</h1>
+  </div>
+  <div style="position:absolute;left:140px;top:520px;width:6px;height:640px;background:#6E1A24"></div>
+  <div style="position:absolute;left:120px;right:80px;top:520px">
+    <div style="display:flex;gap:40px;align-items:flex-start;height:215px"><i style="flex:none;width:46px;height:46px;border-radius:50%;background:#6E1A24;display:block"></i><div><div class="k">2023</div><div style="font-weight:800;font-size:64px;letter-spacing:-.03em">R$ 588,9 mi</div></div></div>
+    <div style="display:flex;gap:40px;align-items:flex-start;height:215px"><i style="flex:none;width:46px;height:46px;border-radius:50%;background:#6E1A24;display:block"></i><div><div class="k">2024</div><div style="font-weight:800;font-size:64px;letter-spacing:-.03em">R$ 635,5 mi</div></div></div>
+    <div style="display:flex;gap:40px;align-items:flex-start"><i style="flex:none;width:46px;height:46px;border-radius:50%;background:#C0272D;display:block;box-shadow:0 0 0 8px #F6BE98,0 0 0 12px #C0272D"></i><div><div class="k">2025</div><div style="font-weight:800;font-size:84px;letter-spacing:-.04em;color:#C0272D">R$ 1,09 bi</div></div></div>
+  </div>
+  <div class="ft"><span>Fonte: Caixa. Valores nominais. Elaboração: Astat.</span><span class="cv">SALVA →</span></div>
+</div>
+
+<script>
+const LOGO=c=>`<div class="lg" style="color:${c}"><svg width="54" height="32" viewBox="316 348 346 204"><path d="M333.66,535.41l92.92-92.92c3.23-3.23,8.48-3.23,11.71,0l64.62,64.62c3.23,3.23,8.48,3.23,11.71,0l97.41-97.41" fill="none" stroke="${c}" stroke-width="31" stroke-linejoin="round"/><rect x="626.43" y="366.8" width="32.49" height="32.49" fill="${c}"/></svg>ASTAT</div>`;
+document.querySelectorAll('.hd').forEach(h=>h.innerHTML=LOGO(h.dataset.c)+`<div class="pl" style="color:${h.dataset.c}">${h.dataset.p}</div>`);
+const T={RR:[2,0],AP:[4,0],AM:[1,1],PA:[3,1],MA:[4,1],CE:[5,1],RN:[6,1],AC:[0,2],RO:[1,2],MT:[2,2],TO:[3,2],PI:[4,2],PE:[5,2],PB:[6,2],MS:[2,3],GO:[3,3],BA:[4,3],SE:[5,3],AL:[6,3],PR:[2,4],DF:[3,4],MG:[4,4],ES:[5,4],SC:[2,5],SP:[3,5],RJ:[4,5],RS:[2,6]};
+const N={SP:9,MG:4,RJ:4,ES:2,PR:2,PE:2,GO:2,SC:2,BA:2};
+const col=n=>n>=9?'#14245E':n>=4?'#1C3AA9':n>=2?'#5D7CD6':'#fff';
+document.getElementById('tiles').innerHTML=Object.entries(T).map(([u,[c,r]])=>{const n=N[u]||1;return `<div style="position:absolute;left:${c*106}px;top:${r*96}px;width:98px;height:88px;border-radius:12px;background:${col(n)};color:${n>=2?'#fff':'#14245E'};display:flex;flex-direction:column;align-items:center;justify-content:center;border:2.5px solid #14245E"><b style="font:700 20px SM">${u}</b><span style="font-weight:800;font-size:30px">${n}</span></div>`}).join('');
+const R=[["Vitória","ES"],["Curitiba","PR"],["Ribeirão Preto","SP"],["Porto Alegre","RS"],["Londrina","PR"]];
+document.getElementById('rank5').innerHTML=R.map(([c,u],i)=>`<div style="display:flex;align-items:baseline;gap:34px;padding:20px 0;border-top:3px solid #14245E;${i==4?'border-bottom:3px solid #14245E':''}"><span style="font-weight:800;font-size:${i==0?96:70}px;letter-spacing:-.04em;width:130px">${i+1}º</span><span style="font-weight:${i==0?800:600};font-size:${i==0?72:56}px;letter-spacing:-.03em;flex:1">${c}</span><span class="k">${u}</span></div>`).join('');
+const SM=[["Vitória",[24,7,14,1,7,7]],["Curitiba",[7,6,7,9,2,23]],["Ribeirão Preto",[4,3,17,16,3,31]]];
+const DN=["Calçada","Acessib.","Mobilid.","Desenho","Ambiente","Atração"];
+document.getElementById('sm').innerHTML=SM.map(([c,v],k)=>`<div style="border-top:3px solid #fff;padding-top:18px"><div style="font-weight:800;font-size:34px;letter-spacing:-.02em;height:84px">${k+1}º ${c}</div>`+v.map((p,i)=>`<div style="margin-top:22px"><div style="display:flex;justify-content:space-between;font:700 18px SM;opacity:.85"><span>${DN[i]}</span><span>${p}º</span></div><div style="position:relative;height:16px;margin-top:8px"><div style="position:absolute;left:0;right:0;top:7px;height:2px;background:rgba(255,255,255,.35)"></div><div style="position:absolute;top:0;left:calc(${(p-1)/46*100}% - 8px);width:16px;height:16px;border-radius:50%;background:${p<=5?'#F9B21B':'#fff'}"></div></div></div>`).join('')+`</div>`).join('');
+</script>
+</body></html>
