@@ -6,112 +6,102 @@
 @font-face{font-family:SM;src:url(file:///root/.fonts/SpaceMono-Regular.ttf);font-weight:400}
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:#333}
-.m{width:1080px;height:1350px;position:relative;overflow:hidden;font-family:SG;color:#14245E;background:#fff}
-/* moldura fixa: logo à esquerda, assunto em texto à direita, fonte embaixo */
+/* tema marinho (base) e tema branco */
+.m{--bg:#14245E;--ink:#FFFFFF;--hl:#F9B21B;--mut:#C9D0E6;--line:#3A4C8A;--soft:#1B2F75;--neg:#FF8A7A;--pos:#7FD8A8;--ctx:#3A4C8A;--box:#F9B21B}
+.m.br{--bg:#FFFFFF;--ink:#141414;--hl:#14245E;--mut:#5E6372;--line:#E3E6EE;--soft:#F4F6FA;--neg:#C0272D;--pos:#0B4D35;--ctx:#D9D6CF;--box:#1C3AA9}
+.m{width:1080px;height:1350px;position:relative;overflow:hidden;font-family:SG;color:var(--ink);background:var(--bg)}
 .hd{position:absolute;left:80px;right:80px;top:70px;display:flex;justify-content:space-between;align-items:center}
-.lg{display:flex;align-items:center;gap:16px;font:700 26px SM;letter-spacing:.18em}
-.as{font:700 19px SM;letter-spacing:.1em;color:#5E6372}
-.ft{position:absolute;left:80px;right:80px;bottom:60px;display:flex;justify-content:space-between;align-items:flex-end;font:400 17px/1.4 SM;color:#5E6372}
-.cv{font:700 19px SM;letter-spacing:.04em;white-space:nowrap;color:#14245E}
-/* título em duas vozes: linha leve + linha pesada, sem grifo */
-.t{position:absolute;left:80px;right:80px;top:190px;letter-spacing:-.035em;line-height:1.02}
-.t .l{display:block;font-weight:400;font-size:74px;color:#141414}
-.t .b{display:block;font-weight:800;font-size:104px;color:#14245E}
-.t .b em{font-style:normal;color:#1C3AA9}
-.sub{font-weight:500;font-size:30px;line-height:1.35;color:#33384A;margin-top:22px}
-.pill{display:inline-block;font:700 18px SM;letter-spacing:.04em;background:#14245E;color:#fff;padding:9px 16px}
+.lg{display:flex;align-items:center;gap:16px;font:700 26px SM;letter-spacing:.18em;color:var(--ink)}
+.pl{font:700 20px SM;letter-spacing:.05em;padding:7px 18px;border-radius:30px;border:2.5px solid var(--ink);color:var(--ink)}
+.ft{position:absolute;left:80px;right:80px;bottom:60px;display:flex;justify-content:space-between;align-items:flex-end;font:400 17px/1.4 SM;color:var(--mut)}
+.cv{font:700 19px SM;letter-spacing:.04em;white-space:nowrap;color:var(--hl)}
+/* título: abertura em peso médio + linha forte no estilo Astat; uma só cor de destaque */
+.t{position:absolute;left:80px;right:80px;top:180px;letter-spacing:-.04em;line-height:.98}
+.t .l{display:block;font-weight:600;font-size:70px;color:var(--ink)}
+.t .b{display:block;font-weight:800;font-size:100px;color:var(--hl);margin-top:6px}
 .mono{font-family:SM}
-.lab{position:absolute;left:0;top:-48px;font:700 15px SM;color:#ccc}
+.k{font:700 20px SM;letter-spacing:.06em;color:var(--hl)}
 </style></head><body>
+<div id="src" style="display:none">
 
-<!-- 10 CONTA À VISTA -->
-<div class="m" id="m10">
-  <div class="hd"><span class="LOGO"></span><span class="as">VAREJO | DEZEMBRO</span></div>
-  <div class="t"><span class="l">Quanto dezembro</span><span class="b">vende <em>a mais?</em></span></div>
-  <div style="position:absolute;left:80px;right:80px;top:560px;border:3px solid #14245E;background:#fff;box-shadow:14px 14px 0 #A9D3F0;padding:46px 50px">
-    <div class="mono" style="font-size:20px;color:#5E6372;letter-spacing:.06em">A CONTA · BRASIL, 2025</div>
-    <div class="mono" style="font-size:34px;line-height:1.7;margin-top:22px;color:#141414">
+<div class="m" data-id="10">
+  <div class="hd"><span class="LOGO"></span><span class="pl">VAREJO</span></div>
+  <div class="t"><span class="l">Quanto dezembro</span><span class="b">vende a mais?</span></div>
+  <div style="position:absolute;left:80px;right:80px;top:560px;border:3px solid var(--ink);background:var(--soft);padding:46px 50px">
+    <div class="k">A CONTA · BRASIL, 2025</div>
+    <div class="mono" style="font-size:34px;line-height:1.7;margin-top:22px">
       vendas de dezembro<br>
-      <span style="color:#5E6372">÷</span> média de jan a nov<br>
-      <span style="display:block;border-top:3px solid #14245E;margin:14px 0 10px;width:100%"></span>
-      <span style="font-weight:700;font-size:64px;color:#14245E">= 1,23</span>
+      <span style="color:var(--mut)">÷</span> média de jan a nov<br>
+      <span style="display:block;border-top:3px solid var(--ink);margin:14px 0 10px"></span>
+      <span style="font-weight:700;font-size:64px;color:var(--hl)">= 1,23</span>
     </div>
   </div>
-  <div style="position:absolute;left:80px;top:1080px"><span class="pill">+23% · volume, já sem a alta de preços</span></div>
+  <div class="mono" style="position:absolute;left:80px;top:1080px;font-size:24px;color:var(--mut)">+23% em volume: a alta de preços já foi descontada.</div>
   <div class="ft"><span>Fonte: IBGE, Pesquisa Mensal de Comércio (tabela 8880).<br>Elaboração: Astat.</span><span class="cv">ARRASTA →</span></div>
 </div>
 
-<!-- 11 LUPA -->
-<div class="m" id="m11">
-  <div class="hd"><span class="LOGO"></span><span class="as">VAREJO | 2025</span></div>
-  <div class="t"><span class="l">O ano do varejo</span><span class="b">cabe em <em>2 meses</em></span></div>
+<div class="m" data-id="11">
+  <div class="hd"><span class="LOGO"></span><span class="pl">VAREJO · 2025</span></div>
+  <div class="t"><span class="l">O ano do varejo cabe</span><span class="b">em 2 meses.</span></div>
   <svg style="position:absolute;left:80px;top:540px" width="920" height="560" viewBox="0 0 920 560">
-    <!-- gráfico pequeno, à esquerda -->
-    <g transform="translate(0,170)">
-      <line x1="0" y1="200" x2="420" y2="200" stroke="#14245E" stroke-width="2"/>
-      <g id="mini"></g>
-    </g>
-    <!-- caixa de recorte e linhas até a lupa -->
-    <rect x="302" y="40" width="118" height="340" fill="none" stroke="#1C3AA9" stroke-width="3"/>
-    <line x1="420" y1="40" x2="520" y2="0" stroke="#1C3AA9" stroke-width="2"/>
-    <line x1="420" y1="380" x2="520" y2="560" stroke="#1C3AA9" stroke-width="2"/>
-    <!-- lupa -->
-    <rect x="520" y="0" width="400" height="560" fill="#F4F6FA" stroke="#1C3AA9" stroke-width="3"/>
-    <line x1="550" y1="400" x2="890" y2="400" stroke="#14245E" stroke-width="3"/>
-    <rect x="585" y="317" width="130" height="83" fill="#14245E"/>
+    <g transform="translate(0,170)"><line x1="0" y1="200" x2="420" y2="200" style="stroke:var(--ink)" stroke-width="2"/><g class="mini"></g></g>
+    <rect x="302" y="40" width="118" height="340" fill="none" style="stroke:var(--box)" stroke-width="3"/>
+    <line x1="420" y1="40" x2="520" y2="0" style="stroke:var(--box)" stroke-width="2"/>
+    <line x1="420" y1="380" x2="520" y2="560" style="stroke:var(--box)" stroke-width="2"/>
+    <rect x="520" y="0" width="400" height="560" style="fill:var(--soft);stroke:var(--box)" stroke-width="3"/>
+    <line x1="550" y1="400" x2="890" y2="400" style="stroke:var(--ink)" stroke-width="3"/>
+    <rect x="585" y="317" width="130" height="83" style="fill:var(--ink)"/>
     <rect x="745" y="90" width="130" height="310" fill="#C0272D"/>
-    <text x="650" y="300" text-anchor="middle" style="font:800 46px SG;fill:#14245E">+10%</text>
-    <text x="810" y="72" text-anchor="middle" style="font:800 56px SG;fill:#C0272D">+23%</text>
-    <text x="650" y="446" text-anchor="middle" style="font:700 22px SM;fill:#14245E">NOV</text>
-    <text x="810" y="446" text-anchor="middle" style="font:700 22px SM;fill:#14245E">DEZ</text>
-    <text x="550" y="520" style="font:400 19px SM;fill:#5E6372">cada mês × média de jan a nov</text>
+    <text x="650" y="300" text-anchor="middle" style="font:800 46px SG;fill:var(--ink)">+10%</text>
+    <text x="810" y="72" text-anchor="middle" style="font:800 56px SG;fill:var(--ink)">+23%</text>
+    <text x="650" y="446" text-anchor="middle" style="font:700 22px SM;fill:var(--ink)">NOV</text>
+    <text x="810" y="446" text-anchor="middle" style="font:700 22px SM;fill:var(--ink)">DEZ</text>
+    <text x="550" y="520" style="font:400 19px SM;fill:var(--mut)">cada mês × média de jan a nov</text>
   </svg>
   <div class="ft"><span>Fonte: IBGE, Pesquisa Mensal de Comércio (tabela 8880).<br>Elaboração: Astat.</span><span class="cv">SALVA PARA O ESTOQUE →</span></div>
 </div>
 
-<!-- 12 TRÊS CONTAS -->
-<div class="m" id="m12">
-  <div class="hd"><span class="LOGO"></span><span class="as">NASCIMENTOS | 2025</span></div>
-  <div class="t"><span class="l">Nasceram mais bebês.</span><span class="b">Mas <em>não o bastante.</em></span></div>
-  <div style="position:absolute;left:80px;right:80px;top:600px;display:grid;grid-template-columns:repeat(3,1fr);gap:0">
-    <div style="border-top:4px solid #14245E;padding:26px 26px 0 0">
-      <div class="mono" style="font-size:20px;font-weight:700;color:#1C3AA9">1 · QUANTOS</div>
+<div class="m" data-id="12">
+  <div class="hd"><span class="LOGO"></span><span class="pl">NASCIMENTOS</span></div>
+  <div class="t"><span class="l">Nasceram mais bebês.</span><span class="b">Mas não o bastante.</span></div>
+  <div style="position:absolute;left:80px;right:80px;top:640px;display:grid;grid-template-columns:repeat(3,1fr)">
+    <div style="border-top:4px solid var(--ink);padding:26px 26px 0 0"><div class="k">1 · QUANTOS</div>
       <div style="font-weight:800;font-size:92px;letter-spacing:-.05em;margin-top:18px">2,44<span style="font-size:44px"> mi</span></div>
-      <div style="font-size:26px;line-height:1.3;color:#33384A;margin-top:8px">nascimentos no Brasil em 2025</div>
-    </div>
-    <div style="border-top:4px solid #14245E;padding:26px 26px 0 26px;border-left:2px solid #E3E6EE">
-      <div class="mono" style="font-size:20px;font-weight:700;color:#1C3AA9">2 · CONTRA 2024</div>
-      <div style="font-weight:800;font-size:92px;letter-spacing:-.05em;margin-top:18px;color:#0B4D35">+3,0%</div>
-      <div style="font-size:26px;line-height:1.3;color:#33384A;margin-top:8px">alta em 26 dos 27 estados</div>
-    </div>
-    <div style="border-top:4px solid #14245E;padding:26px 0 0 26px;border-left:2px solid #E3E6EE">
-      <div class="mono" style="font-size:20px;font-weight:700;color:#1C3AA9">3 · CONTRA 2015–19</div>
-      <div style="font-weight:800;font-size:92px;letter-spacing:-.05em;margin-top:18px;color:#C0272D">−14,7%</div>
-      <div style="font-size:26px;line-height:1.3;color:#33384A;margin-top:8px">ainda abaixo da média antes da pandemia</div>
-    </div>
+      <div style="font-size:26px;line-height:1.3;color:var(--mut);margin-top:8px">nascimentos no Brasil em 2025</div></div>
+    <div style="border-top:4px solid var(--ink);padding:26px 26px 0 26px;border-left:2px solid var(--line)"><div class="k">2 · CONTRA 2024</div>
+      <div style="font-weight:800;font-size:92px;letter-spacing:-.05em;margin-top:18px;color:var(--pos)">+3,0%</div>
+      <div style="font-size:26px;line-height:1.3;color:var(--mut);margin-top:8px">alta em 26 dos 27 estados</div></div>
+    <div style="border-top:4px solid var(--ink);padding:26px 0 0 26px;border-left:2px solid var(--line)"><div class="k">3 · CONTRA 2015–19</div>
+      <div style="font-weight:800;font-size:92px;letter-spacing:-.05em;margin-top:18px;color:var(--neg)">−14,7%</div>
+      <div style="font-size:26px;line-height:1.3;color:var(--mut);margin-top:8px">ainda abaixo da média antes da pandemia</div></div>
   </div>
   <div class="ft"><span>Fonte: IBGE, Estatísticas do Registro Civil 2025 (tabela 2609).<br>Elaboração: Astat.</span><span class="cv">COMENTE O SEU ESTADO →</span></div>
 </div>
 
-<!-- 13 TRECHO DA FONTE -->
-<div class="m" id="m13">
-  <div class="hd"><span class="LOGO"></span><span class="as">NASCIMENTOS | 2025</span></div>
-  <div class="t"><span class="l">26 estados subiram.</span><span class="b">Só <em>um caiu.</em></span></div>
+<div class="m" data-id="13">
+  <div class="hd"><span class="LOGO"></span><span class="pl">NASCIMENTOS</span></div>
+  <div class="t"><span class="l">26 estados subiram.</span><span class="b">Só um caiu.</span></div>
   <div style="position:absolute;left:80px;right:80px;top:560px">
-    <div class="mono" style="font-size:18px;color:#5E6372;margin-bottom:12px">Nascimentos, variação de 2024 para 2025 (%)</div>
-    <div id="tab" class="mono" style="border:2px solid #C9CEDA;font-size:27px"></div>
+    <div class="mono" style="font-size:18px;color:var(--mut);margin-bottom:12px">Nascimentos, variação de 2024 para 2025 (%)</div>
+    <div class="mono tab" style="border:2px solid var(--line);font-size:27px"></div>
   </div>
   <div class="ft"><span>Fonte: IBGE, Estatísticas do Registro Civil 2025 (tabela 2609).<br>Elaboração: Astat.</span><span class="cv">ACHE O SEU ESTADO →</span></div>
 </div>
-
+</div>
+<div id="out"></div>
 <script>
-const LOGO=c=>`<span class="lg" style="color:${c}"><svg width="54" height="32" viewBox="316 348 346 204"><path d="M333.66,535.41l92.92-92.92c3.23-3.23,8.48-3.23,11.71,0l64.62,64.62c3.23,3.23,8.48,3.23,11.71,0l97.41-97.41" fill="none" stroke="${c}" stroke-width="31" stroke-linejoin="round"/><rect x="626.43" y="366.8" width="32.49" height="32.49" fill="${c}"/></svg>ASTAT</span>`;
-document.querySelectorAll('.LOGO').forEach(e=>e.outerHTML=LOGO('#14245E'));
-// barras de 2025 (cinza = contexto; nov e dez com o valor publicado)
+const LOGO=`<span class="lg"><svg width="54" height="32" viewBox="316 348 346 204"><path d="M333.66,535.41l92.92-92.92c3.23-3.23,8.48-3.23,11.71,0l64.62,64.62c3.23,3.23,8.48,3.23,11.71,0l97.41-97.41" fill="none" style="stroke:var(--ink)" stroke-width="31" stroke-linejoin="round"/><rect x="626.43" y="366.8" width="32.49" height="32.49" style="fill:var(--ink)"/></svg>ASTAT</span>`;
 const V=[-3,-8,-1,-1.5,3.5,-3.5,1.5,2,-3.5,4,10,23];
-document.getElementById('mini').innerHTML=V.map((v,i)=>{const h=Math.abs(v)*7,x=i*35+4;const c=i==11?'#C0272D':i==10?'#14245E':'#D9D6CF';return `<rect x="${x}" y="${v>=0?200-h:200}" width="27" height="${h}" fill="${c}"/>`}).join('');
-// trecho da tabela
 const R=[["Brasil","3,0",0],["Acre","9,4",0],["Sergipe","6,9",0],["Rondônia","6,6",0],["Distrito Federal","5,4",0],["…","",2],["Maranhão","−0,2",1]];
-document.getElementById('tab').innerHTML=R.map(([n,v,k],i)=>`<div style="display:flex;justify-content:space-between;padding:16px 22px;${i?'border-top:1px solid #E3E6EE;':''}${i==0?'background:#F4F6FA;font-weight:700;':''}${k==1?'outline:4px solid #C0272D;outline-offset:-4px;color:#C0272D;font-weight:700;':''}${k==2?'color:#9AA1B2;':''}"><span>${n}</span><span>${v}</span></div>`).join('');
+const out=document.getElementById('out');
+for(const tema of ['nv','br']){
+  document.querySelectorAll('#src .m').forEach(m=>{
+    const c=m.cloneNode(true); c.id=`m${m.dataset.id}-${tema}`; if(tema=='br') c.classList.add('br');
+    c.querySelectorAll('.LOGO').forEach(e=>e.outerHTML=LOGO);
+    c.querySelectorAll('.mini').forEach(g=>g.innerHTML=V.map((v,i)=>{const h=Math.abs(v)*7,x=i*35+4;const col=i==11?'#C0272D':i==10?'var(--ink)':'var(--ctx)';return `<rect x="${x}" y="${v>=0?200-h:200}" width="27" height="${h}" style="fill:${col}"/>`}).join(''));
+    c.querySelectorAll('.tab').forEach(t=>t.innerHTML=R.map(([n,v,k],i)=>`<div style="display:flex;justify-content:space-between;padding:16px 22px;${i?'border-top:1px solid var(--line);':''}${i==0?'background:var(--soft);font-weight:700;':''}${k==1?'outline:4px solid var(--neg);outline-offset:-4px;color:var(--neg);font-weight:700;':''}${k==2?'color:var(--mut);':''}"><span>${n}</span><span>${v}</span></div>`).join(''));
+    out.appendChild(c);
+  });
+}
 </script>
 </body></html>
