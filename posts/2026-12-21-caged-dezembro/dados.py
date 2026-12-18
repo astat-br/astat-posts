@@ -1,0 +1,5 @@
+UF = {"Rondônia":(-2340,-0.76),"Acre":(-461,-0.40),"Amazonas":(-6670,-1.15),"Roraima":(-988,-1.15),"Pará":(-15470,-1.49),"Amapá":(-1137,-1.09),"Tocantins":(-4407,-1.63),"Maranhão":(-4084,-0.59),"Piauí":(-2470,-0.64),"Ceará":(-10800,-0.74),"Rio Grande do Norte":(-5306,-0.95),"Paraíba":(-2684,-0.49),"Pernambuco":(-9462,-0.59),"Alagoas":(-2949,-0.61),"Sergipe":(-2481,-0.69),"Bahia":(-19498,-0.87),"Minas Gerais":(-72755,-1.44),"Espírito Santo":(-9972,-1.07),"Rio de Janeiro":(-23591,-0.59),"São Paulo":(-224282,-1.51),"Paraná":(-51087,-1.52),"Santa Catarina":(-47948,-1.79),"Rio Grande do Sul":(-36707,-1.26),"Mato Grosso do Sul":(-11281,-1.61),"Mato Grosso":(-19030,-1.91),"Goiás":(-22840,-1.39),"Distrito Federal":(-7381,-0.69)}
+MES=[152651,438107,78750,237270,152321,161540,133982,151179,213830,93923,84109,-618164]
+DEZ={2021:-265811,2022:-431011,2023:-430159,2024:-535547,2025:-618164}
+SET={"Serviços":-280810,"Indústria":-135087,"Construção":-104077,"Comércio":-54355,"Agropecuária":-43836}
+print(sum(MES), sum(MES[:11]), round(618164/sum(MES[:11])*100,1), sum(v for v,_ in UF.values()), sum(SET.values()))
