@@ -8,6 +8,7 @@
 body{background:#333}
 /* tema marinho (base) e tema branco */
 .m{--bg:#14245E;--ink:#FFFFFF;--hl:#F9B21B;--mut:#C9D0E6;--line:#3A4C8A;--soft:#1B2F75;--neg:#FF8A7A;--pos:#7FD8A8;--ctx:#3A4C8A;--box:#F9B21B}
+.m.pt{--bg:#141414;--ink:#FFFFFF;--hl:#F9B21B;--mut:#B8BCC6;--line:#3A3A3A;--soft:#202020;--neg:#FF8A7A;--pos:#7FD8A8;--ctx:#444444;--box:#F9B21B}
 .m.br{--bg:#FFFFFF;--ink:#141414;--hl:#14245E;--mut:#5E6372;--line:#E3E6EE;--soft:#F4F6FA;--neg:#C0272D;--pos:#0B4D35;--ctx:#D9D6CF;--box:#1C3AA9}
 .m{width:1080px;height:1350px;position:relative;overflow:hidden;font-family:SG;color:var(--ink);background:var(--bg)}
 .hd{position:absolute;left:80px;right:80px;top:70px;display:flex;justify-content:space-between;align-items:center}
@@ -94,9 +95,9 @@ const LOGO=`<span class="lg"><svg width="54" height="32" viewBox="316 348 346 20
 const V=[-3,-8,-1,-1.5,3.5,-3.5,1.5,2,-3.5,4,10,23];
 const R=[["Brasil","3,0",0],["Acre","9,4",0],["Sergipe","6,9",0],["Rondônia","6,6",0],["Distrito Federal","5,4",0],["…","",2],["Maranhão","−0,2",1]];
 const out=document.getElementById('out');
-for(const tema of ['nv','br']){
+for(const tema of ['nv','br','pt']){
   document.querySelectorAll('#src .m').forEach(m=>{
-    const c=m.cloneNode(true); c.id=`m${m.dataset.id}-${tema}`; if(tema=='br') c.classList.add('br');
+    const c=m.cloneNode(true); c.id=`m${m.dataset.id}-${tema}`; if(tema!='nv') c.classList.add(tema);
     c.querySelectorAll('.LOGO').forEach(e=>e.outerHTML=LOGO);
     c.querySelectorAll('.mini').forEach(g=>g.innerHTML=V.map((v,i)=>{const h=Math.abs(v)*7,x=i*35+4;const col=i==11?'#C0272D':i==10?'var(--ink)':'var(--ctx)';return `<rect x="${x}" y="${v>=0?200-h:200}" width="27" height="${h}" style="fill:${col}"/>`}).join(''));
     c.querySelectorAll('.tab').forEach(t=>t.innerHTML=R.map(([n,v,k],i)=>`<div style="display:flex;justify-content:space-between;padding:16px 22px;${i?'border-top:1px solid var(--line);':''}${i==0?'background:var(--soft);font-weight:700;':''}${k==1?'outline:4px solid var(--neg);outline-offset:-4px;color:var(--neg);font-weight:700;':''}${k==2?'color:var(--mut);':''}"><span>${n}</span><span>${v}</span></div>`).join(''));
