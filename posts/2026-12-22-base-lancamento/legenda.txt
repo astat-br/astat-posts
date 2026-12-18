@@ -1,0 +1,13 @@
+A Base de dados Astat está no ar: 55 indicadores do Brasil, dos 27 estados e dos 5.570 municípios.
+
+São 8 temas, de população e PIB a empresas, comércio, assistência social e contas das prefeituras. Cada número traz a fonte e a tabela de origem. Quando é uma conta nossa, ela aparece na página.
+
+No vídeo, o caminho: escolha o indicador, marque os territórios e veja em linha, tabela ou mapa. Depois, baixe em CSV ou como imagem. Sem cadastro.
+
+Um exemplo do que dá para tirar de lá: em 2024, São Paulo tinha 85,5 estabelecimentos para cada mil moradores. O Pará, 24,9. Ache o seu estado na página 4.
+
+O uso é livre, inclusive em trabalho pago, citando "Astat, Base de dados Astat". Em janeiro, entram as empresas abertas e fechadas, da Receita Federal.
+
+Link na bio: dados.astat.com.br
+
+Fonte: IBGE, Tesouro Nacional e outros órgãos oficiais, indicador a indicador. Estabelecimentos por mil moradores: conta Astat com o CEMPRE e a estimativa de população do IBGE.
