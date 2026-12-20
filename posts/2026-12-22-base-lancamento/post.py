@@ -26,12 +26,12 @@ h1{{font-weight:800;letter-spacing:-.045em;line-height:.98;font-size:60px;margin
 .st .sb{{width:110px;height:14px}} .st .sb i{{display:block;height:14px;background:{BL};border-radius:3px}} .st .pc{{font:700 19px SM;width:64px;text-align:right}}
 """
 P = []
-P.append(f"""<div class="p" id="p1" style="background:{YL};color:{NV}">{hd(1, NV, NV, YL)}
-<div class="ct" style="top:170px"><span class="tg" style="background:{NV}">LANÇAMENTO · 22/12</span>
-<div style="font-weight:900;font-size:430px;letter-spacing:-.07em;line-height:.85;margin-top:40px;margin-left:-12px">55</div>
+P.append(f"""<div class="p" id="p1" style="background:{NV};color:#fff">{hd(1, '#fff', YL, INK)}
+<div class="ct" style="top:170px"><span class="tg" style="background:{YL};color:{INK}">LANÇAMENTO · 22/12</span>
+<div style="font-weight:900;font-size:430px;letter-spacing:-.07em;line-height:.85;margin-top:40px;margin-left:-12px;color:{YL}">55</div>
 <h1 style="font-size:92px;margin-top:10px">indicadores abertos, do Brasil ao seu município.</h1>
-<p class="sub" style="color:{INK}">A Base de dados Astat está no ar: 27 estados e 5.570 municípios, com fonte, série histórica e download livre.</p></div>
-<div class="ft" style="color:{NV}"><span>dados.astat.com.br</span><span style="font-weight:700">LINK NA BIO →</span></div></div>""")
+<p class="sub" style="color:#DCE1F0">A Base de dados Astat está no ar: 27 estados e 5.570 municípios, com fonte, série histórica e download livre.</p></div>
+<div class="ft" style="color:#C9D0E6"><span>dados.astat.com.br</span><span style="font-weight:700;color:{YL}">LINK NA BIO →</span></div></div>""")
 temas = "".join(f'<div class="tm"><i style="background:{c}"></i>{n}<b>{"em breve" if q is None else q}</b></div>' for n, q, c in TEMAS)
 P.append(f"""<div class="p" id="p3">{hd(3)}
 <div class="ct"><span class="tg">O QUE TEM DENTRO</span>
@@ -47,13 +47,13 @@ P.append(f"""<div class="p" id="p4">{hd(4)}
 <h1 style="font-size:52px">Ache o seu estado. Um exemplo do que a Base calcula: quantos negócios há para cada mil moradores.</h1></div>
 <div style="position:absolute;left:64px;right:64px;top:440px;display:grid;grid-template-columns:1fr 1fr;gap:44px"><div>{col(cols[0],0)}</div><div>{col(cols[1],14)}</div></div>
 <div class="ft"><span>Conta Astat: unidades locais (CEMPRE) ÷ população estimada (IBGE).</span><span>Elaboração: Astat</span></div></div>""")
-P.append(f"""<div class="p" id="p5" style="background:{NV};color:#fff">{hd(5, '#fff', YL, INK)}
-<div class="ct"><span class="tg" style="background:#fff;color:{NV}">COMO MEDIMOS</span>
+P.append(f"""<div class="p" id="p5">{hd(5)}
+<div class="ct"><span class="tg" style="background:{NV}">COMO MEDIMOS</span>
 <div style="font-size:31px;line-height:1.45;margin-top:40px;max-width:930px">
 <p><b>Fonte em cada número:</b> cada indicador traz o órgão e a tabela de origem, como a tabela do IBGE no SIDRA.</p>
 <p style="margin-top:24px"><b>Contas Astat:</b> quando o número é um cálculo nosso, ele leva o selo e a conta aparece na página.</p>
 <p style="margin-top:24px"><b>Uso livre:</b> licença CC BY 4.0. Pode usar, inclusive em trabalho pago, citando “Astat, Base de dados Astat”.</p>
 <p style="margin-top:24px"><b>Próximos:</b> empresas abertas e fechadas, da Receita Federal, em janeiro de 2027. Educação vem em seguida.</p></div></div>
-<div class="ft" style="color:#C9D0E6"><span>O mundo, contado em números.</span><span>dados.astat.com.br</span></div></div>""")
+<div class="ft"><span>O mundo, contado em números.</span><span>dados.astat.com.br</span></div></div>""")
 open("/home/claude/base/post.html", "w").write(f'<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><style>{css}</style></head><body>{"".join(P)}</body></html>')
 print("ok")

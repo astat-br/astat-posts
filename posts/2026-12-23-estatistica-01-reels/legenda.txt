@@ -1,13 +1,13 @@
-Subiu depois do programa. Funcionou?
+Será que a decisão aumentou as vendas?
 
-Nem sempre. Um exemplo com dados reais: em dezembro de 2025, o varejo vendeu 23% a mais que a média de janeiro a novembro. E vendeu mais em todos os 27 estados, de +14,5% em Roraima a +30,3% em Santa Catarina. Um programa lançado em novembro ia parecer um sucesso sem ter feito nada.
+Nem sempre dá para saber só olhando o antes e o depois. Um exemplo com dados reais: em dezembro de 2025, o varejo vendeu 23% a mais que a média de janeiro a novembro. E vendeu mais em todos os 27 estados, de +14,5% em Roraima a +30,3% em Santa Catarina. Uma loja que mudou alguma coisa em novembro ia achar que a mudança deu certo, mesmo sem ela ter feito nada.
 
 Antes de dizer que funcionou, três perguntas:
 1. Isso sobe todo ano nessa época?
-2. Quem não teve o programa também subiu?
+2. Quem não tomou a decisão também subiu?
 3. O número começou baixo demais e só voltou ao normal?
 
-A conta certa compara quem teve o programa com quem não teve, no mesmo período. O que sobra de diferença é o efeito.
+A conta certa compara quem tomou a decisão com quem não tomou, no mesmo período. O que sobra de diferença é o efeito.
 
 Salve para a próxima reunião de resultados.
 

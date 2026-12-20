@@ -1,13 +1,13 @@
-"Subiu depois do programa" é uma das frases mais comuns em relatório de resultado. E uma das que menos provam.
+"Será que a decisão aumentou as vendas?" A resposta mais comum é olhar o antes e o depois. E é a que menos prova.
 
-Um exemplo com dados públicos. Em dezembro de 2025, o varejo brasileiro vendeu 23% a mais do que a média de janeiro a novembro (IBGE, Pesquisa Mensal de Comércio). Vendeu mais em todos os 27 estados: de +14,5% em Roraima a +30,3% em Santa Catarina. Se algum estado tivesse lançado um programa para o comércio em novembro, o gráfico de dezembro ia parecer um sucesso. Sem o programa ter feito nada.
+Um exemplo com dados públicos. Em dezembro de 2025, o varejo brasileiro vendeu 23% a mais do que a média de janeiro a novembro (IBGE, Pesquisa Mensal de Comércio). Vendeu mais em todos os 27 estados: de +14,5% em Roraima a +30,3% em Santa Catarina. Se uma empresa tivesse mudado alguma coisa em novembro, o gráfico de dezembro ia parecer um sucesso. Sem a mudança ter feito nada.
 
-É sazonalidade. E ela é só um dos motivos para um número subir. Antes de atribuir o resultado ao programa, vale fazer três perguntas:
+É sazonalidade. E ela é só um dos motivos para um número subir. Antes de atribuir o resultado à decisão, vale fazer três perguntas:
 
 1. Isso sobe todo ano nessa época?
-2. Quem não teve o programa também subiu no mesmo período?
+2. Quem não tomou a decisão também subiu no mesmo período?
 3. O número começou baixo demais e só voltou ao nível de sempre?
 
-A conta que responde é a comparação com um grupo que não recebeu o programa, no mesmo período. O efeito é a diferença entre os dois, não a subida de um deles.
+A conta que responde é a comparação com quem não tomou a decisão, no mesmo período. O efeito é a diferença entre os dois, não a subida de um deles.
 
 Este é o primeiro Astat Estatística: uma ideia de método por vez, com dado de verdade.

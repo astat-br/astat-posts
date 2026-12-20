@@ -80,28 +80,33 @@ h1{{font-weight:800;letter-spacing:-.045em;line-height:.98;font-size:60px;margin
 P = []
 # 1 capa: parece, mas não é
 P.append(f"""<div class="p" id="p1">{hd(1)}
-<div class="ct" style="top:200px">
- <div class="k" style="color:{RD}">Parece</div>
- <h1 style="font-size:84px;margin-top:16px;color:#9a9a9a;text-decoration:line-through;text-decoration-thickness:7px">Dezembro é mês de contratar.</h1>
- <div class="k" style="color:{PT};margin-top:90px">O dado</div>
- <h1 style="font-size:96px;margin-top:16px;color:{NV}">Em dezembro de 2025, o Brasil fechou 637 mil vagas com carteira.</h1>
- <p class="sub">Foi o único mês do ano com mais demissões do que contratações.</p>
+<div class="ct" style="top:190px">
+ <span class="tg">BRASIL · DEZEMBRO DE 2025</span>
+ <div style="font-weight:600;font-size:74px;letter-spacing:-.04em;line-height:1;margin-top:34px">Dezembro fecha vagas.</div>
+ <div style="font-weight:800;font-size:112px;letter-spacing:-.05em;line-height:.96;margin-top:10px;color:{NV}">Em 2025, foram 637 mil.</div>
+ <p class="sub">O único mês do ano com mais demissões do que contratações.</p>
 </div>
+<div style="position:absolute;left:80px;top:720px;transform:scale(.92);transform-origin:left top">{mensal()}</div>
 <div class="ft"><span>Fonte: MTE, Novo Caged, com ajustes.</span><span style="font-weight:700;color:{INK}">SALVA PARA PLANEJAR JANEIRO →</span></div></div>""")
 # 2 o ano em barras
 P.append(f"""<div class="p" id="p2">{hd(2)}
-<div class="ct"><span class="tg">BRASIL · 2025 · SALDO DE VAGAS POR MÊS</span>
+<div class="ct"><span class="tg">BRASIL · 2025 · SALDO DE VAGAS</span>
 <h1>De janeiro a novembro, o país abriu 1,90 milhão de vagas. Dezembro levou 637 mil de volta.</h1></div>
-<div style="position:absolute;left:80px;top:500px">{mensal()}</div>
+<div style="position:absolute;left:64px;right:64px;top:520px">
+ <div class="yr" style="height:150px"><span class="a" style="width:250px;font-size:26px">JAN A NOV</span><div class="bar" style="width:560px;background:{NV};height:80px"></div></div>
+ <div style="font-weight:800;font-size:52px;letter-spacing:-.03em;margin:-10px 0 20px 272px;color:{NV}">+1,90 milhão</div>
+ <div class="yr" style="height:150px"><span class="a" style="width:250px;font-size:26px">DEZEMBRO</span><div class="bar" style="width:{560*637/1904:.0f}px;background:{RD};height:80px"></div></div>
+ <div style="font-weight:800;font-size:52px;letter-spacing:-.03em;margin:-10px 0 0 272px;color:{RD}">−637 mil</div>
+</div>
 <p class="sub" style="position:absolute;left:64px;top:1100px">É uma em cada três vagas abertas de janeiro a novembro. Saldo é contratações menos demissões.</p>
 {FT}</div>""")
 # 3 todo ano
-P.append(f"""<div class="p" id="p3" style="background:{YL}">{hd(3, INK, INK, YL)}
+P.append(f"""<div class="p" id="p3">{hd(3)}
 <div class="ct"><span class="tg">DEZEMBRO DE CADA ANO · SALDO DE VAGAS</span>
 <h1>Dezembro fechou vagas em todos os anos desde 2021. Em 2025, o fechamento foi o maior.</h1></div>
 <div style="position:absolute;left:64px;top:540px">{anos()}</div>
-<p class="sub" style="position:absolute;left:64px;top:1080px;color:{INK}">Números revisados, já com as declarações que as empresas entregaram depois do prazo.</p>
-<div class="ft" style="color:{INK}"><span>Fonte: MTE, Novo Caged, com ajustes (via Banco Central).</span><span>Elaboração: Astat</span></div></div>""")
+<p class="sub" style="position:absolute;left:64px;top:1080px">Números revisados, já com as declarações que as empresas entregaram depois do prazo.</p>
+<div class="ft"><span>Fonte: MTE, Novo Caged, com ajustes (via Banco Central).</span><span>Elaboração: Astat</span></div></div>""")
 # 4 setores
 P.append(f"""<div class="p" id="p4">{hd(4)}
 <div class="ct"><span class="tg">DEZEMBRO DE 2025 · POR SETOR · 1ª DIVULGAÇÃO</span>
@@ -116,13 +121,13 @@ P.append(f"""<div class="p" id="p5">{hd(5)}
 <div style="position:absolute;left:64px;right:64px;top:400px;display:grid;grid-template-columns:1fr 1fr;gap:44px">{estados()}</div>
 <div class="ft"><span>Saldo de dezembro ÷ vagas com carteira em novembro.</span><span>Fonte: MTE, sumário dez/2025</span></div></div>""")
 # 6 como medimos
-P.append(f"""<div class="p" id="p6" style="background:{NV};color:#fff">{hd(6, '#fff', YL, INK)}
-<div class="ct"><span class="tg" style="background:#fff;color:{NV}">COMO MEDIMOS</span>
+P.append(f"""<div class="p" id="p6">{hd(6)}
+<div class="ct"><span class="tg" style="background:{NV}">COMO MEDIMOS</span>
 <div style="font-size:31px;line-height:1.45;margin-top:40px;max-width:930px">
 <p><b>Saldo</b> é o número de contratações com carteira menos o de demissões no mês, do Novo Caged, do Ministério do Trabalho e Emprego.</p>
 <p style="margin-top:24px"><b>Brasil, por mês e por ano:</b> série com ajustes, já com as declarações entregues depois do prazo, publicada pelo Banco Central (série 28763). O saldo é a diferença do total de vagas de um mês para o outro.</p>
 <p style="margin-top:24px"><b>Setores e estados:</b> primeira divulgação, no sumário de dezembro de 2025. Por estado, saldo de dezembro dividido pelas vagas com carteira em novembro.</p>
 <p style="margin-top:24px"><b>O que o dado não mostra:</b> o Caged conta só emprego com carteira. Informais e servidores ficam de fora.</p></div></div>
-<div class="ft" style="color:#C9D0E6"><span>O mundo, contado em números.</span><span>astat.com.br</span></div></div>""")
+<div class="ft"><span>O mundo, contado em números.</span><span>astat.com.br</span></div></div>""")
 open("/home/claude/caged/post.html", "w").write(f'<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><style>{css}</style></head><body>{"".join(P)}</body></html>')
 print("ok")
