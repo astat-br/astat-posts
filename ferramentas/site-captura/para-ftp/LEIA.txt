@@ -1,15 +1,10 @@
-Subir por FTP em astat.com.br (pasta public_html), mantendo as pastas:
+Por que ainda aparecia o Tally: o servidor da Hostinger guarda o arquivo .js em cache por até 7 dias.
+O seu upload deu certo; o site é que continuava entregando a cópia antiga.
 
-1. novidades.php           ->  /novidades.php        (NOVO: recebe as inscrições)
-2. js/astat-novidades.js   ->  /js/astat-novidades.js (SUBSTITUI o que já está lá)
+Solução: as 3 páginas agora chamam /js/astat-novidades.js?v=2, que força a versão nova.
 
-As páginas indice-001, indicador-001 e estudos já foram trocadas por você; não precisa subir de novo.
+Subir por FTP (public_html), substituindo:
+  indice-001.html, indicador-001.html, estudos.html   (mesmo lugar de antes)
 
-O que o novidades.php faz: recebe nome (opcional), email, aceite e origem; manda um email para
-contato@astat.com.br e guarda a lista em inscritos.csv numa pasta "astat-novidades" fora do public_html
-(se a hospedagem não deixar, ela fica em public_html/.astat-novidades, bloqueada para o público).
-Para baixar a lista: pelo FTP ou Gerenciador de Arquivos da Hostinger, pasta astat-novidades.
-
-Teste: abra astat.com.br/indice-001, clique em "ler o estudo (pdf)", preencha com o seu email e envie.
-Deve chegar um email em contato@astat.com.br com o assunto "Novidades Astat: novo inscrito (indice-001)".
-Se não chegar, confira o spam; a lista no CSV é gravada mesmo assim.
+Não precisa subir de novo o novidades.php nem o js/astat-novidades.js: os dois já estão certos no servidor.
+Se ainda aparecer o Tally: no hPanel, Desempenho > CDN > Limpar cache, e recarregue a página com Ctrl+Shift+R.
