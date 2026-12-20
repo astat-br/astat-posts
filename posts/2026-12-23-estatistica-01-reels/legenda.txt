@@ -1,14 +1,15 @@
-Será que a decisão aumentou as vendas?
+O que teria acontecido sem a decisão?
 
-Nem sempre dá para saber só olhando o antes e o depois. Um exemplo com dados reais: em dezembro de 2025, o varejo vendeu 23% a mais que a média de janeiro a novembro. E vendeu mais em todos os 27 estados, de +14,5% em Roraima a +30,3% em Santa Catarina. Uma loja que mudou alguma coisa em novembro ia achar que a mudança deu certo, mesmo sem ela ter feito nada.
+É a pergunta que separa efeito de coincidência. Em estatística, a resposta se chama contrafactual.
 
-Antes de dizer que funcionou, três perguntas:
-1. Isso sobe todo ano nessa época?
-2. Quem não tomou a decisão também subiu?
-3. O número começou baixo demais e só voltou ao normal?
+Um exemplo com o varejo brasileiro. Em dezembro de 2025, as vendas ficaram 11,7% acima de novembro. Se alguém tivesse tomado uma decisão em novembro, ia parecer que funcionou.
 
-A conta certa compara quem tomou a decisão com quem não tomou, no mesmo período. O que sobra de diferença é o efeito.
+Só que dezembro sobe todo ano. Sem decisão nenhuma, dezembro vendeu 15,6% mais que novembro em 2022, 14,2% mais em 2023 e 10,7% mais em 2024. Aplicando essas subidas a novembro de 2025, o esperado para dezembro era um índice entre 128,5 e 134,2. O real foi 129,6, dentro da faixa. Nada ali indica efeito da decisão.
+
+Melhor ainda é ter um grupo de comparação: quem não tomou a decisão, no mesmo período. O efeito é a diferença das diferenças, ou seja, quanto um grupo mudou a mais que o outro.
+
+Efeito = real − contrafactual.
 
 Salve para a próxima reunião de resultados.
 
-Fonte: IBGE, Pesquisa Mensal de Comércio (tabela 8880), volume de vendas do varejo, 2025. Elaboração: Astat.
+Fonte: IBGE, Pesquisa Mensal de Comércio (tabela 8880), índice de volume de vendas do varejo, Brasil, 2022 a 2025 (2022 = 100). Elaboração: Astat.

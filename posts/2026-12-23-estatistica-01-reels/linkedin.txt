@@ -1,13 +1,9 @@
-"Será que a decisão aumentou as vendas?" A resposta mais comum é olhar o antes e o depois. E é a que menos prova.
+Para saber se uma decisão funcionou, a pergunta não é "o número subiu?". É "o que teria acontecido sem ela?". Em estatística, essa resposta se chama contrafactual.
 
-Um exemplo com dados públicos. Em dezembro de 2025, o varejo brasileiro vendeu 23% a mais do que a média de janeiro a novembro (IBGE, Pesquisa Mensal de Comércio). Vendeu mais em todos os 27 estados: de +14,5% em Roraima a +30,3% em Santa Catarina. Se uma empresa tivesse mudado alguma coisa em novembro, o gráfico de dezembro ia parecer um sucesso. Sem a mudança ter feito nada.
+Um exemplo com dados públicos. Em dezembro de 2025, o volume de vendas do varejo brasileiro ficou 11,7% acima de novembro (IBGE, Pesquisa Mensal de Comércio). Qualquer decisão tomada em novembro ia parecer um sucesso.
 
-É sazonalidade. E ela é só um dos motivos para um número subir. Antes de atribuir o resultado à decisão, vale fazer três perguntas:
+Mas dezembro sobe todo ano. Sem decisão nenhuma, dezembro vendeu 15,6% mais que novembro em 2022, 14,2% mais em 2023 e 10,7% mais em 2024. Aplicando essas três subidas a novembro de 2025, o contrafactual de dezembro fica numa faixa: índice entre 128,5 e 134,2. O real foi 129,6. Está dentro da faixa, então não há sinal de efeito.
 
-1. Isso sobe todo ano nessa época?
-2. Quem não tomou a decisão também subiu no mesmo período?
-3. O número começou baixo demais e só voltou ao nível de sempre?
+A versão mais forte dessa conta usa um grupo de comparação, quem não tomou a decisão no mesmo período. O efeito passa a ser a diferença das diferenças: quanto um grupo mudou a mais que o outro. Ela desconta a sazonalidade e qualquer choque que atingiu os dois grupos ao mesmo tempo.
 
-A conta que responde é a comparação com quem não tomou a decisão, no mesmo período. O efeito é a diferença entre os dois, não a subida de um deles.
-
-Este é o primeiro Astat Estatística: uma ideia de método por vez, com dado de verdade.
+Efeito = real − contrafactual. É o primeiro Astat Estatística: um conceito por vez, com dado de verdade.

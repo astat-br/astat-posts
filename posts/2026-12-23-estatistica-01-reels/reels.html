@@ -4,67 +4,94 @@
 @font-face{font-family:SM;src:url(file:///root/.fonts/SpaceMono-Regular.ttf);font-weight:400}
 *{margin:0;padding:0;box-sizing:border-box}
 body{width:1080px;height:1920px;overflow:hidden;background:#fff;color:#141414;font-family:SG}
-.top{position:absolute;left:90px;right:90px;top:140px;display:flex;justify-content:space-between;align-items:center}
+.top{position:absolute;left:80px;right:80px;top:130px;display:flex;justify-content:space-between;align-items:center}
 .lg{display:flex;align-items:center;gap:16px;font:700 28px SM;letter-spacing:.18em}
-.pp{font:700 22px SM;letter-spacing:.14em;padding:10px 20px;border-radius:30px;background:#F9B21B;color:#141414}
-.sc{position:absolute;left:90px;right:90px;top:330px;bottom:300px;opacity:0}
-h1{font-weight:800;letter-spacing:-.045em;line-height:.98;font-size:104px}
-h2{font-weight:800;letter-spacing:-.04em;line-height:1.02;font-size:76px}
-.y{color:#1C3AA9}
-.p{font-size:46px;line-height:1.3;color:#33384A;margin-top:40px}
-.k{font:700 26px SM;letter-spacing:.12em;color:#5E6372}
-.bars{position:absolute;left:0;right:0;bottom:60px;height:640px;display:flex;align-items:flex-end;gap:16px}
-.bars .bb{flex:1;background:#D9D6CF;border-radius:8px 8px 0 0;position:relative}
-.bars{padding-bottom:50px}
-.bars .bb.on{background:#F9B21B}
-.lab{position:absolute;left:0;right:0;top:-70px;text-align:center;font:800 52px SG;color:#14245E}
-.ax{position:absolute;left:0;right:0;bottom:0;display:flex;gap:16px;font:700 22px SM;color:#5E6372}
-.ax span{flex:1;text-align:center}
-.row{display:flex;align-items:center;gap:24px;height:120px;font-size:44px;font-weight:700}
-.row .b{height:70px;border-radius:8px;background:#F9B21B}
-.ck{display:flex;gap:28px;align-items:flex-start;margin-top:46px;font-size:50px;line-height:1.2;font-weight:700}
-.ck b{font:700 40px SM;color:#1C3AA9;width:70px;flex:none;margin-top:8px}
-.ft{position:absolute;left:90px;right:90px;bottom:170px;font:400 22px SM;color:#5E6372}
+.pp{font:700 22px SM;letter-spacing:.14em;padding:10px 20px;border-radius:30px;background:#14245E;color:#fff}
+.step{position:absolute;left:80px;top:250px;font:700 24px SM;letter-spacing:.12em;color:#5E6372}
+.tt{position:absolute;left:80px;right:80px;top:300px;font-weight:800;font-size:72px;letter-spacing:-.045em;line-height:1.02}
+.cap{position:absolute;left:80px;right:80px;top:1400px;font-size:40px;line-height:1.3;color:#33384A}
+.cap b{color:#141414}
+.src{position:absolute;left:80px;right:80px;top:1650px;font:400 20px SM;color:#5E6372}
+svg text{font-family:SG}
+.ax{font:700 22px SM;fill:#5E6372}
+#stage{position:absolute;left:0;top:0}
 </style></head><body>
 <div class="top"><span class="lg"><svg width="62" height="37" viewBox="316 348 346 204"><path d="M333.66,535.41l92.92-92.92c3.23-3.23,8.48-3.23,11.71,0l64.62,64.62c3.23,3.23,8.48,3.23,11.71,0l97.41-97.41" fill="none" stroke="#141414" stroke-width="31" stroke-linejoin="round"/><rect x="626.43" y="366.8" width="32.49" height="32.49" fill="#141414"/></svg>ASTAT</span><span class="pp">ESTATÍSTICA Nº 01</span></div>
-
-<div class="sc" id="s1"><div class="k">UMA PERGUNTA DE MÉTODO</div><h1 style="margin-top:40px">Será que a decisão</h1><h1 class="y" style="margin-top:20px">aumentou as vendas?</h1></div>
-
-<div class="sc" id="s2"><div class="k">IMAGINE</div><h2 style="margin-top:30px">Em novembro, uma rede de lojas decide abrir aos domingos. Em dezembro, as vendas sobem <span class="y">23%</span>.</h2>
- <div class="bars" id="b2"></div></div>
-
-<div class="sc" id="s3"><div class="k">O QUE O DADO MOSTRA</div><h2 style="margin-top:30px">Dezembro vende mais em <span class="y">todos os 27 estados</span>. Com ou sem essa decisão.</h2>
- <div style="margin-top:80px">
-  <div class="row"><span style="width:380px">Santa Catarina</span><div class="b" id="r1"></div><span id="v1">+30,3%</span></div>
-  <div class="row"><span style="width:380px">Brasil</span><div class="b" id="r2" style="background:#14245E"></div><span id="v2">+23%</span></div>
-  <div class="row"><span style="width:380px">Roraima</span><div class="b" id="r3"></div><span id="v3">+14,5%</span></div>
- </div>
- <p class="p">É o Natal. Em estatística, o nome é sazonalidade.</p></div>
-
-<div class="sc" id="s4"><div class="k">O JEITO CERTO</div><h2 style="margin-top:30px">Compare com quem <span class="y">não tomou</span> a decisão, no mesmo mês.</h2>
- <p class="p">Se os dois subiram 23%, o efeito da decisão é zero. O que conta é a diferença entre eles.</p></div>
-
-<div class="sc" id="s5"><div class="k">ANTES DE DIZER QUE FUNCIONOU</div>
- <div class="ck"><b>1</b><span>Isso sobe todo ano nessa época?</span></div>
- <div class="ck"><b>2</b><span>Quem não tomou a decisão também subiu?</span></div>
- <div class="ck"><b>3</b><span>O número começou baixo demais e só voltou ao normal?</span></div></div>
-
-<div class="sc" id="s6"><h1>Vender mais depois <span class="y">não prova</span> que a decisão funcionou.</h1><p class="p">Salve para a próxima reunião de resultados.</p></div>
-
-<div class="ft" id="ft">Vendas do varejo em 2025, cada mês × média de jan a nov. Fonte: IBGE, PMC (tabela 8880). Elaboração: Astat.</div>
+<div class="step" id="step"></div>
+<div class="tt" id="tt"></div>
+<svg id="stage" width="1080" height="1920" viewBox="0 0 1080 1920"></svg>
+<div class="cap" id="cap"></div>
+<div class="src" id="src">Fonte: IBGE, Pesquisa Mensal de Comércio (tabela 8880), volume de vendas do varejo, Brasil, índice 2022 = 100. Elaboração: Astat.</div>
 <script>
-const S=[[0,4.5],[4.5,12.5],[12.5,22],[22,29],[29,36.5],[36.5,40]];
-const V=[0,0,0,0,0,0,0,0,0,0,10,23];
-const M="J F M A M J J A S O N D".split(" ");
-const b2=document.getElementById('b2');
-b2.innerHTML=V.map((v,i)=>`<div class="bb ${i==11?'on':''}">${i==11?'<span class="lab">+23%</span>':i==10?'<span class="lab" style="color:#5E6372;font-size:40px">+10%</span>':''}</div>`).join('')+'<div class="ax">'+M.map(m=>`<span>${m}</span>`).join('')+'</div>';
-const ease=t=>t<0?0:t>1?1:t*t*(3-2*t);
+const D={"2022":[93.23,88.2,96.92,96.99,100.59,96.86,99.18,99.63,97.04,101.36,106.67,123.32],"2023":[95.77,89.28,100.28,97.54,99.57,98.27,101.67,102.12,100.2,101.52,109.42,124.93],"2024":[99.59,95.84,105.28,98.91,106.56,101.57,105.57,106.82,101.78,107.62,114.37,126.63],"2025":[102.74,97.39,104.49,104.22,108.54,102.1,106.9,107.19,102.67,108.7,116.05,129.65]};
+const NV="#14245E",YL="#F9B21B",RD="#C0272D",GR="#D9D6CF",BL="#1C3AA9",INK="#141414";
+const E=t=>t<0?0:t>1?1:t*t*(3-2*t);
+const S=[ // [início, fim, passo, título, legenda]
+ [0,5,"","O que teria acontecido sem a decisão?","Em estatística, isso tem nome: <b>contrafactual</b>. É a conta que separa efeito de coincidência."],
+ [5,12,"1 · O ANTES E O DEPOIS","Uma decisão em novembro. Em dezembro, vendas 11,7% maiores.","Este é o varejo brasileiro em 2025, mês a mês. Olhando só o antes e o depois, parece efeito."],
+ [12,20,"2 · SAZONALIDADE","Dezembro sobe todo ano.","Nos três anos anteriores, sem decisão nenhuma, dezembro vendeu de <b>10,7% a 15,6%</b> mais que novembro."],
+ [20,29,"3 · CONTRAFACTUAL","O esperado sem a decisão é uma faixa.","Aplicando a subida dos anos anteriores a novembro de 2025, dezembro deveria ficar <b>entre 128,5 e 134,2</b>. Ficou em <b>129,6</b>, dentro da faixa: nada a atribuir à decisão."],
+ [29,36,"4 · GRUPO DE COMPARAÇÃO","Melhor ainda: comparar com quem não decidiu.","O efeito é a <b>diferença das diferenças</b>: quanto um grupo mudou a mais que o outro, no mesmo período."],
+ [36,40,"","Efeito = real − contrafactual.","Salve para a próxima reunião de resultados."]];
+const st=document.getElementById('stage');
+function line(pts,c,w,dash){return `<polyline fill="none" stroke="${c}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round" ${dash?`stroke-dasharray="${dash}"`:''} points="${pts.map(p=>p.join(',')).join(' ')}"/>`}
+// área do gráfico
+const L=110,R=990,T=620,B=1320;
+function chart2025(k,show){ // série 2025, k = fração desenhada
+  const ymin=90,ymax=136, X=i=>L+(R-L)*i/11, Y=v=>B-(B-T)*(v-ymin)/(ymax-ymin);
+  let s=''; for(const v of [100,110,120,130]) s+=`<line x1="${L}" x2="${R}" y1="${Y(v)}" y2="${Y(v)}" stroke="#E3E6EE" stroke-width="2"/><text x="${L-14}" y="${Y(v)+8}" text-anchor="end" class="ax">${v}</text>`;
+  "JFMAMJJASOND".split('').forEach((m,i)=>s+=`<text x="${X(i)}" y="${B+44}" text-anchor="middle" class="ax">${m}</text>`);
+  const n=Math.max(2,Math.floor(1+11*k)); const pts=D["2025"].slice(0,n).map((v,i)=>[X(i),Y(v)]);
+  s+=line(pts,NV,7);
+  if(show.dec){ s+=`<line x1="${X(10)}" x2="${X(10)}" y1="${T}" y2="${B}" stroke="${INK}" stroke-width="3" stroke-dasharray="8 8"/><text x="${X(10)-14}" y="${B-30}" text-anchor="end" style="font:700 24px SM;fill:${INK}">DECISÃO</text>`;
+    s+=`<circle cx="${X(11)}" cy="${Y(D["2025"][11])}" r="16" fill="${NV}"/><text x="${X(11)-24}" y="${Y(D["2025"][11])-28}" text-anchor="end" style="font:800 52px SG;fill:${NV}">+11,7%</text>`;}
+  return s;
+}
+function bars(k){ // dez sobre nov por ano
+  const ys=["2022","2023","2024","2025"], r=ys.map(y=>D[y][11]/D[y][10]-1);
+  const X=i=>L+60+i*215, Y0=B, h=v=>v/0.17*(B-T-40);
+  let s=`<line x1="${L}" x2="${R}" y1="${B}" y2="${B}" stroke="${INK}" stroke-width="3"/>`;
+  ys.forEach((y,i)=>{const g=E((k-i*.12)/.5), hh=h(r[i])*g; const c=y=="2025"?NV:GR;
+    s+=`<rect x="${X(i)}" y="${B-hh}" width="150" height="${hh}" rx="6" fill="${c}"/><text x="${X(i)+75}" y="${B+50}" text-anchor="middle" style="font:700 30px SM;fill:${INK}">${y}</text>`;
+    s+=`<text x="${X(i)+75}" y="${B-hh-20}" text-anchor="middle" style="font:800 46px SG;fill:${INK};opacity:${g}">+${(r[i]*100).toFixed(1).replace('.',',')}%</text>`;});
+  s+=`<text x="${L}" y="${T-10}" class="ax">DEZEMBRO SOBRE NOVEMBRO</text>`;
+  return s;
+}
+function fan(k){ // novembro -> dezembro com a faixa
+  const ymin=110,ymax=138, X=i=>[L+120,R-160][i], Y=v=>B-(B-T)*(v-ymin)/(ymax-ymin);
+  const nov=D["2025"][10], lo=128.5, hi=134.2, real=129.65;
+  let s=''; for(const v of [115,120,125,130,135]) s+=`<line x1="${L}" x2="${R}" y1="${Y(v)}" y2="${Y(v)}" stroke="#E3E6EE" stroke-width="2"/><text x="${L-14}" y="${Y(v)+8}" text-anchor="end" class="ax">${v}</text>`;
+  s+=`<text x="${X(0)}" y="${B+44}" text-anchor="middle" class="ax">NOV/25</text><text x="${X(1)}" y="${B+44}" text-anchor="middle" class="ax">DEZ/25</text>`;
+  const g=E(k/.35); const xm=X(0)+(X(1)-X(0))*g;
+  s+=`<polygon points="${X(0)},${Y(nov)} ${xm},${Y(nov+(hi-nov)*g)} ${xm},${Y(nov+(lo-nov)*g)}" fill="${YL}" opacity=".55"/>`;
+  s+=`<circle cx="${X(0)}" cy="${Y(nov)}" r="14" fill="${NV}"/>`;
+  if(k>.35){const a=E((k-.35)/.2); s+=`<text x="${X(1)+26}" y="${Y(hi)+10}" style="font:700 26px SM;fill:${INK};opacity:${a}">134,2</text><text x="${X(1)+26}" y="${Y(lo)+30}" style="font:700 26px SM;fill:${INK};opacity:${a}">128,5</text><text x="${(X(0)+X(1))/2}" y="${Y(hi)-40}" text-anchor="middle" style="font:700 26px SM;fill:${INK};opacity:${a}">ESPERADO SEM A DECISÃO</text>`;}
+  if(k>.55){const a=E((k-.55)/.2); s+=line([[X(0),Y(nov)],[X(1),Y(real)]],NV,7); s+=`<circle cx="${X(1)}" cy="${Y(real)}" r="18" fill="${NV}" opacity="${a}"/><text x="${X(1)}" y="${Y(lo)+130}" text-anchor="middle" style="font:800 46px SG;fill:${NV};opacity:${a}">real: 129,6</text>`;}
+  return s;
+}
+function did(k){ // esquema de diferença em diferenças
+  const X=i=>[L+120,(L+R)/2,R-120][i], Y=v=>B-(B-T)*v/10;
+  let s=`<line x1="${X(1)}" x2="${X(1)}" y1="${T}" y2="${B}" stroke="${INK}" stroke-width="3" stroke-dasharray="8 8"/><text x="${X(1)+14}" y="${T+30}" style="font:700 24px SM;fill:${INK}">DECISÃO</text>`;
+  const a=E(k/.4), b=E((k-.35)/.35);
+  s+=line([[X(0),Y(3)],[X(1),Y(4)],[X(1)+(X(2)-X(1))*a,Y(4+3*a)]],GR,7)+line([[X(0),Y(5)],[X(1),Y(6)],[X(1)+(X(2)-X(1))*a,Y(6+3*a+2.2*a)]],NV,7);
+  s+=`<text x="${X(0)}" y="${Y(5)-60}" style="font:700 26px SM;fill:${NV}">QUEM DECIDIU</text><text x="${X(0)}" y="${Y(3)+50}" style="font:700 26px SM;fill:#8A8F9C">QUEM NÃO DECIDIU</text>`;
+  if(b>0){ s+=line([[X(1),Y(6)],[X(2),Y(9)]],NV,4,"10 10"); s+=`<line x1="${X(2)+30}" x2="${X(2)+30}" y1="${Y(9)}" y2="${Y(11.2)}" stroke="${RD}" stroke-width="8" opacity="${b}"/><text x="${X(2)+10}" y="${Y(11.2)-24}" text-anchor="end" style="font:800 46px SG;fill:${RD};opacity:${b}">efeito</text>`;}
+  return s;
+}
+function end(k){const a=E(k/.4);return `<g opacity="${a}">`+line([[L+60,B-200],[ (L+R)/2,B-380],[R-60,B-300]],NV,7)+line([[(L+R)/2,B-380],[R-60,B-470]],NV,4,"10 10")+`<line x1="${R-40}" x2="${R-40}" y1="${B-300}" y2="${B-470}" stroke="${RD}" stroke-width="8"/></g>`}
 window.render=t=>{
- S.forEach(([a,b],i)=>{const e=document.getElementById('s'+(i+1));let o=ease((t-a)/.5)*(1-ease((t-b+.4)/.4));if(i==5)o=ease((t-a)/.5);e.style.opacity=o;e.style.transform=`translateY(${(1-ease((t-a)/.6))*30}px)`});
- const g=ease((t-6)/2.2);
- [...b2.querySelectorAll('.bb')].forEach((d,i)=>{const v=V[i];d.style.height=(Math.max(v,0)/23*520*g+30)+'px';d.querySelector('.lab')&&(d.querySelector('.lab').style.opacity=ease((t-8)/.5))});
- [[1,30.3],[2,23],[3,14.5]].forEach(([k,v],j)=>{document.getElementById('r'+k).style.width=(v/30.3*360*ease((t-14.5-j*.4)/1.2))+'px';document.getElementById('v'+k).style.opacity=ease((t-15.5-j*.4)/.4)});
- document.getElementById('ft').style.opacity=(t>4.5&&t<21.6)?1:0;
+  const i=S.findIndex(([a,b])=>t>=a&&t<b); const [a,b,step,tt,cap]=S[i<0?S.length-1:i]; const k=(t-a)/(b-a);
+  const fadeIn=E((t-a)/.5), fadeOut=i==S.length-1?1:1-E((t-(b-.35))/.35), o=fadeIn*fadeOut;
+  for(const id of ['step','tt','cap']) document.getElementById(id).style.opacity=o;
+  document.getElementById('step').textContent=step; document.getElementById('tt').textContent=tt; document.getElementById('cap').innerHTML=cap;
+  let s=''; if(i==0) s=`<g opacity="${o}">`+line([[L+60,B-200],[(L+R)/2,B-380]],NV,7)+line([[(L+R)/2,B-380],[(L+R)/2+(R-60-(L+R)/2)*E(k/.6),B-380-90*E(k/.6)]],NV,7)+line([[(L+R)/2,B-380],[(L+R)/2+(R-60-(L+R)/2)*E((k-.3)/.6),B-380+80*E((k-.3)/.6)]],GR,7,"14 12")+`<g opacity="${E((k-.6)/.2)}"><text x="${R-60}" y="${B-410}" text-anchor="end" style="font:700 24px SM;fill:${NV}">REAL</text><text x="${R-60}" y="${B-250}" text-anchor="end" style="font:700 24px SM;fill:#8A8F9C">SEM A DECISÃO</text></g></g>`;
+  if(i==1) s=`<g opacity="${o}">`+chart2025(E(k/.55),{dec:k>.55})+`</g>`;
+  if(i==2) s=`<g opacity="${o}">`+bars(k)+`</g>`;
+  if(i==3) s=`<g opacity="${o}">`+fan(k)+`</g>`;
+  if(i==4) s=`<g opacity="${o}">`+did(k)+`</g>`;
+  if(i==5) s=end(k);
+  st.innerHTML=s;
+  document.getElementById('src').style.opacity=(i>=1&&i<=3)?o:0;
 };
 render(0);
 </script></body></html>
