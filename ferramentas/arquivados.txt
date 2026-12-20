@@ -1,3 +1,5 @@
 # pastas de posts arquivados no perfil (um por linha)
 2026-12-14-exemplo-espremedor
 2026-12-11-jovens
+2026-12-14-estabelecimentos
+2026-12-15-nascimentos
