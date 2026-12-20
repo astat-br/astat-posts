@@ -1,6 +1,6 @@
-O que teria acontecido se a decisão não tivesse sido tomada?
+O que é um contrafactual?
 
-É a pergunta que separa efeito de coincidência. Em estatística, a resposta se chama contrafactual.
+É o que teria acontecido se a decisão não tivesse sido tomada. Sem ele, não dá para separar efeito de coincidência.
 
 Um exemplo com o varejo brasileiro. Em dezembro de 2025, as vendas ficaram 11,7% acima de novembro. Se alguém tivesse tomado uma decisão em novembro, ia parecer que funcionou.
 

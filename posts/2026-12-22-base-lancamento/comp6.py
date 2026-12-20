@@ -1,7 +1,7 @@
 import os, sys
 from PIL import Image
 from concurrent.futures import ProcessPoolExecutor
-J = [("feed", "bg_feed.png", "mask_feed.png", (520, 1040), (110, 200)), ("story", "bg_story.png", "mask_story.png", (680, 1360), (200, 400))]
+J = [("feed", "bg_feed.png", "mask_feed.png", (520, 1040), (110, 200))]
 fr = sorted(os.listdir("fr6"))
 def job(args):
     nome, bg, mk, sz, pos, f = args
