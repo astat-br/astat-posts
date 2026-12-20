@@ -6,4 +6,4 @@ Mas dezembro sobe todo ano. Sem decisão nenhuma, dezembro vendeu 15,6% mais que
 
 A versão mais forte dessa conta usa um grupo de comparação, quem não tomou a decisão no mesmo período. O efeito passa a ser a diferença das diferenças: quanto um grupo mudou a mais que o outro. Ela desconta a sazonalidade e qualquer choque que atingiu os dois grupos ao mesmo tempo.
 
-Efeito = real − contrafactual. É o primeiro Astat Estatística: um conceito por vez, com dado de verdade.
+Efeito = real − contrafactual. É o primeiro post da série Astat Estatística.
