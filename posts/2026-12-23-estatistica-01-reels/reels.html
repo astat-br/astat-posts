@@ -35,9 +35,11 @@ svg text{font-family:SG}
 <div class="sc" id="s0"><div class="abre">
  <span class="pill">CONCEITO</span>
  <div class="blk">O que é um <b>contrafactual?</b></div>
- <p>É o que teria acontecido <b>se a decisão não tivesse sido tomada</b>.</p>
- <p style="margin-top:34px">Sem ele, não dá para separar efeito de coincidência. Vamos fazer a conta com o varejo brasileiro.</p>
-</div></div>
+ <p>É o que teria acontecido <b>caso uma certa decisão não tivesse sido tomada.</b></p>
+</div>
+ <div id="fx0" style="position:absolute;left:70px;right:70px;top:1130px;height:16px;display:flex;gap:6px"><i style="flex:1;background:#005F73;border-radius:8px"></i><i style="flex:1;background:#1C3AA9;border-radius:8px"></i><i style="flex:1;background:#F9B21B;border-radius:8px"></i><i style="flex:1;background:#C0272D;border-radius:8px"></i><i style="flex:1;background:#0B4D35;border-radius:8px"></i><i style="flex:1;background:#F2551D;border-radius:8px"></i></div>
+ <p class="cap" style="top:1196px;font-size:42px">Sem ele, não dá para separar efeito de coincidência. Vamos fazer a conta com o varejo brasileiro.</p>
+</div>
 
 <!-- 2, 3, 4: gráficos -->
 <div class="sc" id="s1"><div class="step">1 · ANTES E DEPOIS</div><div class="tt">Uma decisão em novembro. <b>Em dezembro, vendas 11,7% maiores.</b></div>
@@ -113,6 +115,7 @@ window.render=t=>{
     el.style.transform=`translateY(${(1-E((t-a)/.5))*24}px)`;
     if(G[i]&&t>=a&&t<b) el.querySelector('svg.g').innerHTML=G[i]((t-a)/(b-a));});
   document.getElementById('top').style.opacity=t<37?1:0;
+  {const k=E((t-.6)/1.1); document.getElementById('fx0').style.clipPath=`inset(0 ${100-100*k}% 0 0)`;}
 };
 render(0);
 </script></body></html>

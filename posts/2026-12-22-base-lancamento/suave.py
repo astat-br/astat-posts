@@ -1,5 +1,5 @@
 import cv2,numpy as np,glob,os
-fs=sorted(glob.glob('fr5/*.jpg')); ims=[cv2.imread(f) for f in fs]
+fs=sorted(glob.glob('fr7/*.jpg')); ims=[cv2.imread(f) for f in fs]
 sm=[cv2.resize(cv2.cvtColor(i,cv2.COLOR_BGR2GRAY),(195,390)) for i in ims]
 d=[0]+[float(np.mean(cv2.absdiff(sm[i],sm[i-1]))) for i in range(1,len(sm))]
 cuts=[i for i in range(1,len(d)-1) if d[i]>25 and d[i-1]<5 and d[i+1]<5 and i<150]
