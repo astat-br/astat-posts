@@ -6,6 +6,6 @@ Dá para escolher os territórios, comparar em linha, tabela ou mapa e baixar em
 
 Um exemplo: em 2024, São Paulo tinha 85,5 estabelecimentos para cada mil moradores. O Pará, 24,9.
 
-Em janeiro, entram empresas abertas e fechadas, da Receita Federal. Se você trabalha com dados de municípios, me diga qual série faz falta.
+Em janeiro, entram empresas abertas e fechadas, da Receita Federal. Se você trabalha com dados de municípios, diga nos comentários qual série faz falta.
 
 dados.astat.com.br

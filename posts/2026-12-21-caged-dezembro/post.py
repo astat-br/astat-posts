@@ -87,7 +87,7 @@ P.append(f"""<div class="p" id="p1">{hd(1)}
  <p class="sub">O único mês do ano com mais demissões do que contratações.</p>
 </div>
 <div style="position:absolute;left:80px;top:720px;transform:scale(.92);transform-origin:left top">{mensal()}</div>
-<div class="ft"><span>Fonte: MTE, Novo Caged, com ajustes.</span><span style="font-weight:700;color:{INK}">SALVA PARA PLANEJAR JANEIRO →</span></div></div>""")
+<div class="ft"><span>Fonte: MTE, Novo Caged, com ajustes.</span><span style="font-weight:700;color:{INK}">SALVE PARA PLANEJAR JANEIRO →</span></div></div>""")
 # 2 o ano em barras
 P.append(f"""<div class="p" id="p2">{hd(2)}
 <div class="ct"><span class="tg">BRASIL · 2025 · SALDO DE VAGAS</span>
@@ -112,12 +112,12 @@ P.append(f"""<div class="p" id="p4">{hd(4)}
 <div class="ct"><span class="tg">DEZEMBRO DE 2025 · POR SETOR · 1ª DIVULGAÇÃO</span>
 <h1>Os cinco setores fecharam vagas. O comércio fechou menos que serviços, indústria e construção.</h1></div>
 <div style="position:absolute;left:64px;top:560px">{setores()}</div>
-<p class="sub" style="position:absolute;left:64px;top:1080px">O fim de ano encerra contratos temporários. É quando muito dono decide quem fica em janeiro.</p>
+<p class="sub" style="position:absolute;left:64px;top:1080px">Em dezembro, encerram muitos contratos temporários de fim de ano.</p>
 <div class="ft"><span>Fonte: MTE, Novo Caged, sumário de dezembro de 2025.</span><span>Elaboração: Astat</span></div></div>""")
 # 5 ache o seu estado
 P.append(f"""<div class="p" id="p5">{hd(5)}
 <div class="ct"><span class="tg">DEZ/2025 · % DAS VAGAS COM CARTEIRA · 1ª DIVULGAÇÃO</span>
-<h1 style="font-size:52px">Ache o seu estado. Todos os 27 fecharam vagas, do mais ao menos.</h1></div>
+<h1 style="font-size:52px">Ache o seu estado. Os 27 fecharam vagas em dezembro.</h1></div>
 <div style="position:absolute;left:64px;right:64px;top:400px;display:grid;grid-template-columns:1fr 1fr;gap:44px">{estados()}</div>
 <div class="ft"><span>Saldo de dezembro ÷ vagas com carteira em novembro.</span><span>Fonte: MTE, sumário dez/2025</span></div></div>""")
 # 6 como medimos

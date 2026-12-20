@@ -44,7 +44,7 @@ def col(c, off):
     return "".join(f'<div class="st"><span class="po">{off+k+1}º</span><span class="nm">{n}</span><span class="sb"><i style="width:{110*v/85.5:.0f}px"></i></span><span class="pc">{br(v)}</span></div>' for k, (n, v) in enumerate(c))
 P.append(f"""<div class="p" id="p4">{hd(4)}
 <div class="ct"><span class="tg">ESTABELECIMENTOS POR MIL MORADORES · 2024</span>
-<h1 style="font-size:52px">Ache o seu estado. Um exemplo do que a Base calcula: quantos negócios há para cada mil moradores.</h1></div>
+<h1 style="font-size:52px">Ache o seu estado. Estabelecimentos para cada mil moradores, em 2024.</h1></div>
 <div style="position:absolute;left:64px;right:64px;top:440px;display:grid;grid-template-columns:1fr 1fr;gap:44px"><div>{col(cols[0],0)}</div><div>{col(cols[1],14)}</div></div>
 <div class="ft"><span>Conta Astat: unidades locais (CEMPRE) ÷ população estimada (IBGE).</span><span>Elaboração: Astat</span></div></div>""")
 P.append(f"""<div class="p" id="p5">{hd(5)}
