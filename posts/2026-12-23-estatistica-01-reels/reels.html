@@ -28,17 +28,17 @@ svg text{font-family:SG}
 .abre p{font-size:44px;line-height:1.32;color:#33384A;margin:46px 10px 0}.abre p b{color:#141414}
 .conta{font:700 31px/1.55 SM;border:3px solid #14245E;border-radius:20px;padding:30px 34px;margin:40px 10px 0;color:#141414}
 .conta i{font-style:normal;display:block;font-size:22px;letter-spacing:.12em;color:#5E6372;margin-bottom:10px}
+.tt0{margin-top:34px;font-weight:500;font-size:84px;letter-spacing:-.04em;line-height:1.02}.tt0 b{display:block;font-weight:800;color:#14245E;letter-spacing:-.05em}
 </style></head><body>
 <div class="top" id="top"><span class="lg"><svg width="62" height="37" viewBox="316 348 346 204"><path d="M333.66,535.41l92.92-92.92c3.23-3.23,8.48-3.23,11.71,0l64.62,64.62c3.23,3.23,8.48,3.23,11.71,0l97.41-97.41" fill="none" stroke="#141414" stroke-width="31" stroke-linejoin="round"/><rect x="626.43" y="366.8" width="32.49" height="32.49" fill="#141414"/></svg>ASTAT</span><span class="pp">ESTATÍSTICA Nº 01</span></div>
 
 <!-- 1 abertura -->
-<div class="sc" id="s0"><div class="abre">
- <span class="pill">CONCEITO</span>
- <div class="blk">O que é um <b>contrafactual?</b></div>
- <p>É o que teria acontecido <b>caso uma certa decisão não tivesse sido tomada.</b></p>
-</div>
- <div id="fx0" style="position:absolute;left:70px;right:70px;top:1130px;height:14px;display:flex"><i style="flex:1;background:#005F73"></i><i style="flex:1;background:#1C3AA9"></i><i style="flex:1;background:#F9B21B"></i><i style="flex:1;background:#C0272D"></i><i style="flex:1;background:#0B4D35"></i><i style="flex:1;background:#F2551D"></i></div>
- <p class="cap" style="top:1196px;font-size:42px">Sem ele, não dá para separar efeito de coincidência. Vamos fazer a conta com o varejo brasileiro.</p>
+<div class="sc" id="s0">
+ <div style="position:absolute;left:80px;right:80px;top:250px"><span class="pill">CONCEITO</span>
+ <div class="tt0">O que é um <b>contrafactual?</b></div></div>
+ <svg class="g" width="1080" height="1920" style="position:absolute;left:0;top:0"></svg>
+ <div style="position:absolute;left:80px;right:80px;top:1300px;height:14px;display:flex"><i style="flex:1;background:#005F73"></i><i style="flex:1;background:#1C3AA9"></i><i style="flex:1;background:#F9B21B"></i><i style="flex:1;background:#C0272D"></i><i style="flex:1;background:#0B4D35"></i><i style="flex:1;background:#F2551D"></i></div>
+ <p class="cap" style="top:1360px;font-size:44px;color:#33384A">É o que teria acontecido <b>caso uma certa decisão não tivesse sido tomada.</b></p>
 </div>
 
 <!-- 2, 3, 4: gráficos -->
@@ -83,7 +83,7 @@ svg text{font-family:SG}
 const D={"2022":[93.23,88.2,96.92,96.99,100.59,96.86,99.18,99.63,97.04,101.36,106.67,123.32],"2023":[95.77,89.28,100.28,97.54,99.57,98.27,101.67,102.12,100.2,101.52,109.42,124.93],"2024":[99.59,95.84,105.28,98.91,106.56,101.57,105.57,106.82,101.78,107.62,114.37,126.63],"2025":[102.74,97.39,104.49,104.22,108.54,102.1,106.9,107.19,102.67,108.7,116.05,129.65]};
 const NV="#14245E",YL="#F9B21B",RD="#C0272D",GR="#D9D6CF",CE="#A9D3F0",INK="#141414";
 const E=t=>t<0?0:t>1?1:t*t*(3-2*t);
-const S=[[0,5],[5,12],[12,19],[19,27],[27,33],[33,37],[37,40]];
+const S=[[0,7],[7,14],[14,21],[21,29],[29,35],[35,39],[39,42]];
 const L=110,R=990,T=610,B=1210;
 const line=(pts,c,w,dash)=>`<polyline fill="none" stroke="${c}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round" ${dash?`stroke-dasharray="${dash}"`:''} points="${pts.map(p=>p.join(',')).join(' ')}"/>`;
 function g1(k){ const ymin=90,ymax=136,X=i=>L+(R-L)*i/11,Y=v=>B-(B-T)*(v-ymin)/(ymax-ymin);
@@ -108,13 +108,21 @@ function g3(k){ const ymin=112,ymax=138,X=i=>[L+120,R-200][i],Y=v=>B-(B-T)*(v-ym
   if(k>.35){const a=E((k-.35)/.2); s+=`<g opacity="${a}"><text x="${X(1)+24}" y="${Y(hi)+10}" style="font:700 28px SM;fill:${INK}">134,2</text><text x="${X(1)+24}" y="${Y(lo)+12}" style="font:700 28px SM;fill:${INK}">128,5</text><text x="${X(1)+24}" y="${Y(hi)-40}" style="font:700 22px SM;fill:${NV}">ESPERADO</text></g>`;}
   if(k>.55){const a=E((k-.55)/.2); s+=`<g opacity="${a}">`+line([[X(0),Y(nov)],[X(1),Y(real)]],RD,7)+`<circle cx="${X(1)}" cy="${Y(real)}" r="18" fill="${RD}"/><text x="${X(1)+24}" y="${Y(lo)+80}" style="font:800 44px SG;fill:${RD}">real:</text><text x="${X(1)+24}" y="${Y(lo)+130}" style="font:800 44px SG;fill:${RD}">129,6</text></g>`;}
   return s; }
-const G=[null,g1,g2,g3];
+function g0(k){ const O=520, P=(pts,f)=>{const n=pts.length-1,u=Math.max(0,Math.min(1,f))*n,i=Math.floor(u),r=u-i; const o=pts.slice(0,i+1); if(i<n) o.push([pts[i][0]+(pts[i+1][0]-pts[i][0])*r,pts[i][1]+(pts[i+1][1]-pts[i][1])*r]); return o.map(p=>[p[0],p[1]+O]);};
+  const pre=[[80,520],[200,500],[320,515],[430,470]], re=[[430,470],[560,400],[690,330],[820,250],[940,170]], cf=[[430,470],[560,440],[690,420],[820,395],[940,375]];
+  let s=''; const a=E(k/.22); if(a>0) s+=line(P(pre,a),INK,9);
+  const d=E((k-.2)/.08); if(d>0) s+=`<g opacity="${d}"><circle cx="430" cy="${470+O}" r="22" fill="${NV}"/><line x1="430" y1="${470+O}" x2="430" y2="${680+O}" stroke="${NV}" stroke-width="3" stroke-dasharray="8 8"/><text x="430" y="${725+O}" text-anchor="middle" style="font:700 26px SM;fill:${NV};letter-spacing:.1em">DECISÃO</text></g>`;
+  const f=E((k-.28)/.32); if(f>0){ s+=`<polyline fill="none" stroke="${NV}" stroke-width="7" stroke-dasharray="4 18" stroke-linecap="round" points="${P(cf,f).map(p=>p.join(',')).join(' ')}"/>`+line(P(re,f),RD,9); }
+  const l=E((k-.58)/.1); if(l>0) s+=`<g opacity="${l}"><circle cx="940" cy="${170+O}" r="18" fill="${RD}"/><text x="940" y="${120+O}" text-anchor="end" style="font:800 40px SG;fill:${RD}">o que aconteceu</text><circle cx="940" cy="${375+O}" r="18" fill="#fff" stroke="${NV}" stroke-width="6"/><text x="940" y="${545+O}" text-anchor="end" style="font:800 40px SG;fill:${NV}">o que teria acontecido</text><text x="940" y="${590+O}" text-anchor="end" style="font:700 24px SM;fill:#5E6372;letter-spacing:.1em">= CONTRAFACTUAL</text></g>`;
+  const e=E((k-.7)/.1); if(e>0) s+=`<g opacity="${e}" stroke="${INK}" stroke-width="3"><line x1="985" y1="${185+O}" x2="985" y2="${360+O}"/><line x1="972" y1="${185+O}" x2="998" y2="${185+O}"/><line x1="972" y1="${360+O}" x2="998" y2="${360+O}"/></g><text x="1000" y="${283+O}" opacity="${e}" style="font:700 22px SM;fill:${INK}" transform="rotate(90 1000 ${283+O})" text-anchor="middle">EFEITO</text>`;
+  return s; }
+const G=[g0,g1,g2,g3];
 window.render=t=>{
   S.forEach(([a,b],i)=>{const el=document.getElementById('s'+i); const last=i==S.length-1;
     const o=E((t-a)/.45)*(last?1:1-E((t-(b-.35))/.35)); el.style.opacity=(t>=a-.01&&t<b+.01)?o:0;
     el.style.transform=`translateY(${(1-E((t-a)/.5))*24}px)`;
     if(G[i]&&t>=a&&t<b) el.querySelector('svg.g').innerHTML=G[i]((t-a)/(b-a));});
-  document.getElementById('top').style.opacity=t<37?1:0;
+  document.getElementById('top').style.opacity=t<39?1:0;
 };
 render(0);
 </script></body></html>
