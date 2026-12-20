@@ -1,0 +1,11 @@
+Subir por FTP em astat.com.br, mantendo as pastas:
+
+1. js/astat-novidades.js  ->  /js/astat-novidades.js   (pasta nova "js" na raiz do site)
+2. indice-001.html, indicador-001.html, estudos.html  ->  substituem as páginas atuais
+   (mesmo nome e lugar dos arquivos que hoje respondem por /indice-001, /indicador-001 e /estudos)
+
+O que mudou nas 3 páginas: os links de /midia/ ganharam data-novidades="..." e, antes de </body>,
+entrou <script src="/js/astat-novidades.js" defer></script>. Nada mais.
+
+Teste depois de subir: abra astat.com.br/indice-001, clique em "ler o estudo (pdf)".
+A janela abre; "Não, obrigado. Só baixar" baixa o PDF. As respostas caem em tally.so (Novidades da Astat).
