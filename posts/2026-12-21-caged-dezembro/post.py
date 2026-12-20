@@ -82,8 +82,7 @@ P = []
 P.append(f"""<div class="p" id="p1">{hd(1)}
 <div class="ct" style="top:190px">
  <span class="tg">BRASIL · DEZEMBRO DE 2025</span>
- <div style="font-weight:600;font-size:74px;letter-spacing:-.04em;line-height:1;margin-top:34px">Dezembro fecha vagas.</div>
- <div style="font-weight:800;font-size:112px;letter-spacing:-.05em;line-height:.96;margin-top:10px;color:{NV}">Em 2025, foram 637 mil.</div>
+ <div style="font-weight:800;font-size:92px;letter-spacing:-.05em;line-height:.96;margin-top:34px;color:{NV}">Dezembro é o mês que fecha vagas. Em 2025, foram 637 mil.</div>
  <p class="sub">O único mês do ano com mais demissões do que contratações.</p>
 </div>
 <div style="position:absolute;left:80px;top:720px;transform:scale(.92);transform-origin:left top">{mensal()}</div>
