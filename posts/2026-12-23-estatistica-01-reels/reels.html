@@ -31,8 +31,8 @@ const S=[ // [início, fim, passo, título, legenda]
  [5,12,"1 · O ANTES E O DEPOIS","Uma decisão em novembro. Em dezembro, vendas 11,7% maiores.","Este é o varejo brasileiro em 2025, mês a mês. Olhando só o antes e o depois, parece efeito."],
  [12,20,"2 · SAZONALIDADE","Dezembro sobe todo ano.","Nos três anos anteriores, sem decisão nenhuma, dezembro vendeu de <b>10,7% a 15,6%</b> mais que novembro."],
  [20,29,"3 · CONTRAFACTUAL","O esperado sem a decisão é uma faixa.","Aplicando a subida dos anos anteriores a novembro de 2025, dezembro deveria ficar <b>entre 128,5 e 134,2</b>. Ficou em <b>129,6</b>, dentro da faixa: nada a atribuir à decisão."],
- [29,36,"4 · GRUPO DE COMPARAÇÃO","Melhor ainda: comparar com quem não decidiu.","O efeito é a <b>diferença das diferenças</b>: quanto um grupo mudou a mais que o outro, no mesmo período."],
- [36,40,"","Efeito = real − contrafactual.","Salve para a próxima reunião de resultados."]];
+ [29,36,"4 · GRUPO DE COMPARAÇÃO","Melhor ainda: comparar com quem não decidiu.","Quem decidiu mudou quanto? E quem não decidiu, no mesmo período? O efeito é a <b>diferença das diferenças</b>. Ela desconta a época do ano e qualquer choque que atingiu os dois."],
+ [36,40,"","Efeito = real − contrafactual.","Antes e depois não basta. Salve para a próxima reunião de resultados."]];
 const st=document.getElementById('stage');
 function line(pts,c,w,dash){return `<polyline fill="none" stroke="${c}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round" ${dash?`stroke-dasharray="${dash}"`:''} points="${pts.map(p=>p.join(',')).join(' ')}"/>`}
 // área do gráfico
@@ -83,13 +83,14 @@ window.render=t=>{
   const i=S.findIndex(([a,b])=>t>=a&&t<b); const [a,b,step,tt,cap]=S[i<0?S.length-1:i]; const k=(t-a)/(b-a);
   const fadeIn=E((t-a)/.5), fadeOut=i==S.length-1?1:1-E((t-(b-.35))/.35), o=fadeIn*fadeOut;
   for(const id of ['step','tt','cap']) document.getElementById(id).style.opacity=o;
+  const big=(i==0||i==4||i==5); document.getElementById('tt').style.fontSize=big?'96px':'72px'; document.getElementById('tt').style.top=big?'600px':'300px'; document.getElementById('step').style.top=big?'550px':'250px'; document.getElementById('cap').style.top=big?'1060px':'1400px'; document.getElementById('cap').style.fontSize=big?'48px':'40px';
   document.getElementById('step').textContent=step; document.getElementById('tt').textContent=tt; document.getElementById('cap').innerHTML=cap;
-  let s=''; if(i==0) s=`<g opacity="${o}">`+line([[L+60,B-200],[(L+R)/2,B-380]],NV,7)+line([[(L+R)/2,B-380],[(L+R)/2+(R-60-(L+R)/2)*E(k/.6),B-380-90*E(k/.6)]],NV,7)+line([[(L+R)/2,B-380],[(L+R)/2+(R-60-(L+R)/2)*E((k-.3)/.6),B-380+80*E((k-.3)/.6)]],GR,7,"14 12")+`<g opacity="${E((k-.6)/.2)}"><text x="${R-60}" y="${B-410}" text-anchor="end" style="font:700 24px SM;fill:${NV}">REAL</text><text x="${R-60}" y="${B-250}" text-anchor="end" style="font:700 24px SM;fill:#8A8F9C">SEM A DECISÃO</text></g></g>`;
+  let s=''; if(false) s=`<g opacity="${o}">`+line([[L+60,B-200],[(L+R)/2,B-380]],NV,7)+line([[(L+R)/2,B-380],[(L+R)/2+(R-60-(L+R)/2)*E(k/.6),B-380-90*E(k/.6)]],NV,7)+line([[(L+R)/2,B-380],[(L+R)/2+(R-60-(L+R)/2)*E((k-.3)/.6),B-380+80*E((k-.3)/.6)]],GR,7,"14 12")+`<g opacity="${E((k-.6)/.2)}"><text x="${R-60}" y="${B-410}" text-anchor="end" style="font:700 24px SM;fill:${NV}">REAL</text><text x="${R-60}" y="${B-250}" text-anchor="end" style="font:700 24px SM;fill:#8A8F9C">SEM A DECISÃO</text></g></g>`;
   if(i==1) s=`<g opacity="${o}">`+chart2025(E(k/.55),{dec:k>.55})+`</g>`;
   if(i==2) s=`<g opacity="${o}">`+bars(k)+`</g>`;
   if(i==3) s=`<g opacity="${o}">`+fan(k)+`</g>`;
-  if(i==4) s=`<g opacity="${o}">`+did(k)+`</g>`;
-  if(i==5) s=end(k);
+  
+  
   st.innerHTML=s;
   document.getElementById('src').style.opacity=(i>=1&&i<=3)?o:0;
 };
