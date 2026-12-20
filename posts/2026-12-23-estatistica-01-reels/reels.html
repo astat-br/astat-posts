@@ -37,7 +37,7 @@ svg text{font-family:SG}
  <div class="blk">O que é um <b>contrafactual?</b></div>
  <p>É o que teria acontecido <b>caso uma certa decisão não tivesse sido tomada.</b></p>
 </div>
- <div id="fx0" style="position:absolute;left:70px;right:70px;top:1130px;height:16px;display:flex;gap:6px"><i style="flex:1;background:#005F73;border-radius:8px"></i><i style="flex:1;background:#1C3AA9;border-radius:8px"></i><i style="flex:1;background:#F9B21B;border-radius:8px"></i><i style="flex:1;background:#C0272D;border-radius:8px"></i><i style="flex:1;background:#0B4D35;border-radius:8px"></i><i style="flex:1;background:#F2551D;border-radius:8px"></i></div>
+ <div id="fx0" style="position:absolute;left:70px;right:70px;top:1130px;height:14px;display:flex"><i style="flex:1;background:#005F73"></i><i style="flex:1;background:#1C3AA9"></i><i style="flex:1;background:#F9B21B"></i><i style="flex:1;background:#C0272D"></i><i style="flex:1;background:#0B4D35"></i><i style="flex:1;background:#F2551D"></i></div>
  <p class="cap" style="top:1196px;font-size:42px">Sem ele, não dá para separar efeito de coincidência. Vamos fazer a conta com o varejo brasileiro.</p>
 </div>
 
@@ -115,7 +115,6 @@ window.render=t=>{
     el.style.transform=`translateY(${(1-E((t-a)/.5))*24}px)`;
     if(G[i]&&t>=a&&t<b) el.querySelector('svg.g').innerHTML=G[i]((t-a)/(b-a));});
   document.getElementById('top').style.opacity=t<37?1:0;
-  {const k=E((t-.6)/1.1); document.getElementById('fx0').style.clipPath=`inset(0 ${100-100*k}% 0 0)`;}
 };
 render(0);
 </script></body></html>
