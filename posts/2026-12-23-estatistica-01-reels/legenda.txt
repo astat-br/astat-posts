@@ -1,4 +1,4 @@
-O que teria acontecido sem a decisão?
+O que teria acontecido se a decisão não tivesse sido tomada?
 
 É a pergunta que separa efeito de coincidência. Em estatística, a resposta se chama contrafactual.
 

@@ -3,96 +3,108 @@
 @font-face{font-family:SM;src:url(file:///root/.fonts/SpaceMono-Bold.ttf);font-weight:700}
 @font-face{font-family:SM;src:url(file:///root/.fonts/SpaceMono-Regular.ttf);font-weight:400}
 *{margin:0;padding:0;box-sizing:border-box}
-body{width:1080px;height:1920px;overflow:hidden;background:#fff;color:#141414;font-family:SG}
+body{width:1080px;height:1920px;overflow:hidden;background:#fff;color:#141414;font-family:SG;position:relative}
 .top{position:absolute;left:80px;right:80px;top:130px;display:flex;justify-content:space-between;align-items:center}
 .lg{display:flex;align-items:center;gap:16px;font:700 28px SM;letter-spacing:.18em}
 .pp{font:700 22px SM;letter-spacing:.14em;padding:10px 20px;border-radius:30px;background:#14245E;color:#fff}
+.sc{position:absolute;inset:0;opacity:0}
 .step{position:absolute;left:80px;top:250px;font:700 24px SM;letter-spacing:.12em;color:#5E6372}
-.tt{position:absolute;left:80px;right:80px;top:300px;font-weight:800;font-size:72px;letter-spacing:-.045em;line-height:1.02}
-.cap{position:absolute;left:80px;right:80px;top:1400px;font-size:40px;line-height:1.3;color:#33384A}
+.tt{position:absolute;left:80px;right:80px;top:296px;font-weight:800;font-size:70px;letter-spacing:-.045em;line-height:1.02}
+.cap{position:absolute;left:80px;right:80px;font-size:40px;line-height:1.3;color:#33384A}
 .cap b{color:#141414}
-.src{position:absolute;left:80px;right:80px;top:1650px;font:400 20px SM;color:#5E6372}
+.src{position:absolute;left:80px;right:80px;top:1600px;font:400 20px SM;color:#5E6372}
+.panel{position:absolute;left:60px;right:60px;top:420px;background:#14245E;border-radius:32px;color:#fff;padding:80px 70px}
+.pill{display:inline-block;font:700 24px SM;letter-spacing:.12em;padding:12px 22px;border-radius:40px;background:#F9B21B;color:#141414}
+.panel h1{font-weight:800;font-size:96px;letter-spacing:-.05em;line-height:.98;margin-top:50px}
+.panel p{font-size:44px;line-height:1.32;color:#DCE1F0;margin-top:50px}
+.panel p b{color:#fff}
+.eq{font:700 40px/1.5 SM;background:#0B163F;border:3px solid #F9B21B;border-radius:20px;padding:30px 34px;margin-top:50px;color:#fff}
 svg text{font-family:SG}
 .ax{font:700 22px SM;fill:#5E6372}
-#stage{position:absolute;left:0;top:0}
 </style></head><body>
-<div class="top"><span class="lg"><svg width="62" height="37" viewBox="316 348 346 204"><path d="M333.66,535.41l92.92-92.92c3.23-3.23,8.48-3.23,11.71,0l64.62,64.62c3.23,3.23,8.48,3.23,11.71,0l97.41-97.41" fill="none" stroke="#141414" stroke-width="31" stroke-linejoin="round"/><rect x="626.43" y="366.8" width="32.49" height="32.49" fill="#141414"/></svg>ASTAT</span><span class="pp">ESTATÍSTICA Nº 01</span></div>
-<div class="step" id="step"></div>
-<div class="tt" id="tt"></div>
-<svg id="stage" width="1080" height="1920" viewBox="0 0 1080 1920"></svg>
-<div class="cap" id="cap"></div>
-<div class="src" id="src">Fonte: IBGE, Pesquisa Mensal de Comércio (tabela 8880), volume de vendas do varejo, Brasil, índice 2022 = 100. Elaboração: Astat.</div>
+<div class="top" id="top"><span class="lg"><svg width="62" height="37" viewBox="316 348 346 204"><path d="M333.66,535.41l92.92-92.92c3.23-3.23,8.48-3.23,11.71,0l64.62,64.62c3.23,3.23,8.48,3.23,11.71,0l97.41-97.41" fill="none" stroke="#141414" stroke-width="31" stroke-linejoin="round"/><rect x="626.43" y="366.8" width="32.49" height="32.49" fill="#141414"/></svg>ASTAT</span><span class="pp">ESTATÍSTICA Nº 01</span></div>
+
+<!-- 1 abertura -->
+<div class="sc" id="s0"><div class="panel">
+ <span class="pill">CONTRAFACTUAL</span>
+ <h1>O que teria acontecido se a decisão não tivesse sido tomada?</h1>
+ <p>É a pergunta que separa <b>efeito</b> de <b>coincidência</b>. Vamos fazer a conta com o varejo brasileiro.</p>
+</div></div>
+
+<!-- 2, 3, 4: gráficos -->
+<div class="sc" id="s1"><div class="step">1 · O ANTES E O DEPOIS</div><div class="tt">Uma decisão em novembro. Em dezembro, vendas 11,7% maiores.</div>
+ <svg class="g" width="1080" height="1920" style="position:absolute;left:0;top:0"></svg>
+ <div class="cap" style="top:1290px">Varejo brasileiro em 2025, mês a mês. Olhando só o antes e o depois, <b>parece efeito</b>.</div><div class="src">Fonte: IBGE, Pesquisa Mensal de Comércio (tabela 8880), volume de vendas do varejo, Brasil, índice 2022 = 100. Elaboração: Astat.</div></div>
+<div class="sc" id="s2"><div class="step">2 · SAZONALIDADE</div><div class="tt">Dezembro sobe todo ano.</div>
+ <svg class="g" width="1080" height="1920" style="position:absolute;left:0;top:0"></svg>
+ <div class="cap" style="top:1290px">Sem decisão nenhuma, dezembro vendeu de <b>10,7% a 15,6%</b> mais que novembro nos três anos anteriores.</div><div class="src">Fonte: IBGE, Pesquisa Mensal de Comércio (tabela 8880). Elaboração: Astat.</div></div>
+<div class="sc" id="s3"><div class="step">3 · CONTRAFACTUAL</div><div class="tt">O esperado sem a decisão é uma faixa.</div>
+ <svg class="g" width="1080" height="1920" style="position:absolute;left:0;top:0"></svg>
+ <div class="cap" style="top:1290px">Com a subida dos anos anteriores, dezembro de 2025 deveria ficar <b>entre 128,5 e 134,2</b>. Ficou em <b>129,6</b>. Dentro da faixa, não há sinal de efeito.</div><div class="src">Fonte: IBGE, Pesquisa Mensal de Comércio (tabela 8880), índice 2022 = 100. Elaboração: Astat.</div></div>
+
+<!-- 5 grupo de comparação -->
+<div class="sc" id="s4"><div class="panel">
+ <span class="pill">DIFERENÇA EM DIFERENÇAS</span>
+ <h1 style="font-size:84px">Melhor ainda: comparar com quem não decidiu.</h1>
+ <div class="eq" style="font-size:30px;padding:28px 26px">efeito =<br>&nbsp;&nbsp;(depois − antes) de quem decidiu<br>− (depois − antes) de quem não decidiu</div>
+ <p style="font-size:40px">Desconta a época do ano e qualquer choque que atingiu os dois grupos.</p>
+</div></div>
+
+<!-- 6 equação -->
+<div class="sc" id="s5">
+ <div style="position:absolute;left:60px;right:60px;top:640px;border:4px solid #14245E;border-radius:28px;padding:70px 40px;text-align:center">
+  <div style="font:700 26px SM;letter-spacing:.12em;color:#5E6372">A CONTA QUE IMPORTA</div>
+  <div style="white-space:nowrap;font-weight:800;font-size:62px;letter-spacing:-.04em;margin-top:30px">Efeito = real − contrafactual</div>
+ </div>
+ <div class="cap" style="top:1110px;text-align:center;font-size:44px">Antes e depois não basta.<br><b>Salve para a próxima reunião de resultados.</b></div>
+</div>
+
+<!-- 7 desfecho -->
+<div class="sc" id="s6" style="background:#14245E;color:#fff">
+ <div style="position:absolute;left:0;right:0;top:640px;text-align:center">
+  <svg width="300" height="177" viewBox="316 348 346 204"><path d="M333.66,535.41l92.92-92.92c3.23-3.23,8.48-3.23,11.71,0l64.62,64.62c3.23,3.23,8.48,3.23,11.71,0l97.41-97.41" fill="none" stroke="#fff" stroke-width="31" stroke-linejoin="round"/><rect x="626.43" y="366.8" width="32.49" height="32.49" fill="#fff"/></svg>
+  <div style="font:700 72px SM;letter-spacing:.18em;margin-top:40px">ASTAT</div>
+  <div style="font-weight:600;font-size:46px;margin-top:40px;color:#DCE1F0">O mundo, contado em números.</div>
+  <div style="font:700 30px SM;letter-spacing:.06em;margin-top:90px;color:#F9B21B">ASTAT.COM.BR · @ASTAT.BR</div>
+  <div style="font:400 26px SM;margin-top:24px;color:#C9D0E6">Astat Estatística: um conceito por vez, com dado de verdade.</div>
+ </div>
+</div>
 <script>
 const D={"2022":[93.23,88.2,96.92,96.99,100.59,96.86,99.18,99.63,97.04,101.36,106.67,123.32],"2023":[95.77,89.28,100.28,97.54,99.57,98.27,101.67,102.12,100.2,101.52,109.42,124.93],"2024":[99.59,95.84,105.28,98.91,106.56,101.57,105.57,106.82,101.78,107.62,114.37,126.63],"2025":[102.74,97.39,104.49,104.22,108.54,102.1,106.9,107.19,102.67,108.7,116.05,129.65]};
-const NV="#14245E",YL="#F9B21B",RD="#C0272D",GR="#D9D6CF",BL="#1C3AA9",INK="#141414";
+const NV="#14245E",YL="#F9B21B",RD="#C0272D",GR="#D9D6CF",CE="#A9D3F0",INK="#141414";
 const E=t=>t<0?0:t>1?1:t*t*(3-2*t);
-const S=[ // [início, fim, passo, título, legenda]
- [0,5,"","O que teria acontecido sem a decisão?","Em estatística, isso tem nome: <b>contrafactual</b>. É a conta que separa efeito de coincidência."],
- [5,12,"1 · O ANTES E O DEPOIS","Uma decisão em novembro. Em dezembro, vendas 11,7% maiores.","Este é o varejo brasileiro em 2025, mês a mês. Olhando só o antes e o depois, parece efeito."],
- [12,20,"2 · SAZONALIDADE","Dezembro sobe todo ano.","Nos três anos anteriores, sem decisão nenhuma, dezembro vendeu de <b>10,7% a 15,6%</b> mais que novembro."],
- [20,29,"3 · CONTRAFACTUAL","O esperado sem a decisão é uma faixa.","Aplicando a subida dos anos anteriores a novembro de 2025, dezembro deveria ficar <b>entre 128,5 e 134,2</b>. Ficou em <b>129,6</b>, dentro da faixa: nada a atribuir à decisão."],
- [29,36,"4 · GRUPO DE COMPARAÇÃO","Melhor ainda: comparar com quem não decidiu.","Quem decidiu mudou quanto? E quem não decidiu, no mesmo período? O efeito é a <b>diferença das diferenças</b>. Ela desconta a época do ano e qualquer choque que atingiu os dois."],
- [36,40,"","Efeito = real − contrafactual.","Antes e depois não basta. Salve para a próxima reunião de resultados."]];
-const st=document.getElementById('stage');
-function line(pts,c,w,dash){return `<polyline fill="none" stroke="${c}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round" ${dash?`stroke-dasharray="${dash}"`:''} points="${pts.map(p=>p.join(',')).join(' ')}"/>`}
-// área do gráfico
-const L=110,R=990,T=620,B=1320;
-function chart2025(k,show){ // série 2025, k = fração desenhada
-  const ymin=90,ymax=136, X=i=>L+(R-L)*i/11, Y=v=>B-(B-T)*(v-ymin)/(ymax-ymin);
+const S=[[0,5],[5,12],[12,19],[19,27],[27,33],[33,37],[37,40]];
+const L=110,R=990,T=520,B=1180;
+const line=(pts,c,w,dash)=>`<polyline fill="none" stroke="${c}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round" ${dash?`stroke-dasharray="${dash}"`:''} points="${pts.map(p=>p.join(',')).join(' ')}"/>`;
+function g1(k){ const ymin=90,ymax=136,X=i=>L+(R-L)*i/11,Y=v=>B-(B-T)*(v-ymin)/(ymax-ymin);
   let s=''; for(const v of [100,110,120,130]) s+=`<line x1="${L}" x2="${R}" y1="${Y(v)}" y2="${Y(v)}" stroke="#E3E6EE" stroke-width="2"/><text x="${L-14}" y="${Y(v)+8}" text-anchor="end" class="ax">${v}</text>`;
+  const a=E((k-.5)/.15); s+=`<rect x="${X(10)}" y="${T}" width="${X(11)-X(10)}" height="${B-T}" fill="${YL}" opacity="${.35*a}"/>`;
   "JFMAMJJASOND".split('').forEach((m,i)=>s+=`<text x="${X(i)}" y="${B+44}" text-anchor="middle" class="ax">${m}</text>`);
-  const n=Math.max(2,Math.floor(1+11*k)); const pts=D["2025"].slice(0,n).map((v,i)=>[X(i),Y(v)]);
-  s+=line(pts,NV,7);
-  if(show.dec){ s+=`<line x1="${X(10)}" x2="${X(10)}" y1="${T}" y2="${B}" stroke="${INK}" stroke-width="3" stroke-dasharray="8 8"/><text x="${X(10)-14}" y="${B-30}" text-anchor="end" style="font:700 24px SM;fill:${INK}">DECISÃO</text>`;
-    s+=`<circle cx="${X(11)}" cy="${Y(D["2025"][11])}" r="16" fill="${NV}"/><text x="${X(11)-24}" y="${Y(D["2025"][11])-28}" text-anchor="end" style="font:800 52px SG;fill:${NV}">+11,7%</text>`;}
-  return s;
-}
-function bars(k){ // dez sobre nov por ano
-  const ys=["2022","2023","2024","2025"], r=ys.map(y=>D[y][11]/D[y][10]-1);
-  const X=i=>L+60+i*215, Y0=B, h=v=>v/0.17*(B-T-40);
-  let s=`<line x1="${L}" x2="${R}" y1="${B}" y2="${B}" stroke="${INK}" stroke-width="3"/>`;
-  ys.forEach((y,i)=>{const g=E((k-i*.12)/.5), hh=h(r[i])*g; const c=y=="2025"?NV:GR;
-    s+=`<rect x="${X(i)}" y="${B-hh}" width="150" height="${hh}" rx="6" fill="${c}"/><text x="${X(i)+75}" y="${B+50}" text-anchor="middle" style="font:700 30px SM;fill:${INK}">${y}</text>`;
-    s+=`<text x="${X(i)+75}" y="${B-hh-20}" text-anchor="middle" style="font:800 46px SG;fill:${INK};opacity:${g}">+${(r[i]*100).toFixed(1).replace('.',',')}%</text>`;});
-  s+=`<text x="${L}" y="${T-10}" class="ax">DEZEMBRO SOBRE NOVEMBRO</text>`;
-  return s;
-}
-function fan(k){ // novembro -> dezembro com a faixa
-  const ymin=110,ymax=138, X=i=>[L+120,R-160][i], Y=v=>B-(B-T)*(v-ymin)/(ymax-ymin);
-  const nov=D["2025"][10], lo=128.5, hi=134.2, real=129.65;
+  const n=Math.max(2,Math.floor(1+11*E(k/.5))); const pts=D["2025"].slice(0,n).map((v,i)=>[X(i),Y(v)]);
+  s+=`<polygon points="${pts.map(p=>p.join(',')).join(' ')} ${pts[pts.length-1][0]},${B} ${X(0)},${B}" fill="${CE}" opacity=".45"/>`+line(pts,NV,7);
+  if(a>0){ s+=`<text x="${X(10)+8}" y="${B-20}" style="font:700 24px SM;fill:${INK};opacity:${a}">DECISÃO</text>`;
+    s+=`<circle cx="${X(11)}" cy="${Y(D["2025"][11])}" r="18" fill="${RD}" opacity="${a}"/><text x="${X(11)-30}" y="${Y(D["2025"][11])+12}" text-anchor="end" style="font:800 60px SG;fill:${RD};opacity:${a}">+11,7%</text>`;}
+  return s; }
+function g2(k){ const ys=["2022","2023","2024","2025"], r=ys.map(y=>D[y][11]/D[y][10]-1), X=i=>L+60+i*215, h=v=>v/0.17*(B-T-60);
+  let s=`<line x1="${L}" x2="${R}" y1="${B}" y2="${B}" stroke="${INK}" stroke-width="3"/><text x="${L}" y="${T}" class="ax">DEZEMBRO SOBRE NOVEMBRO</text>`;
+  ys.forEach((y,i)=>{const g=E((k-i*.1)/.45),hh=h(r[i])*g,c=y=="2025"?RD:NV;
+    s+=`<rect x="${X(i)}" y="${B-hh}" width="150" height="${hh}" rx="6" fill="${c}" opacity="${y=="2025"?1:.85}"/><text x="${X(i)+75}" y="${B+50}" text-anchor="middle" style="font:700 30px SM;fill:${INK}">${y}</text><text x="${X(i)+75}" y="${B-hh-20}" text-anchor="middle" style="font:800 48px SG;fill:${c};opacity:${g}">+${(r[i]*100).toFixed(1).replace('.',',')}%</text>`;});
+  return s; }
+function g3(k){ const ymin=112,ymax=138,X=i=>[L+120,R-200][i],Y=v=>B-(B-T)*(v-ymin)/(ymax-ymin),nov=D["2025"][10],lo=128.5,hi=134.2,real=129.65;
   let s=''; for(const v of [115,120,125,130,135]) s+=`<line x1="${L}" x2="${R}" y1="${Y(v)}" y2="${Y(v)}" stroke="#E3E6EE" stroke-width="2"/><text x="${L-14}" y="${Y(v)+8}" text-anchor="end" class="ax">${v}</text>`;
   s+=`<text x="${X(0)}" y="${B+44}" text-anchor="middle" class="ax">NOV/25</text><text x="${X(1)}" y="${B+44}" text-anchor="middle" class="ax">DEZ/25</text>`;
-  const g=E(k/.35); const xm=X(0)+(X(1)-X(0))*g;
-  s+=`<polygon points="${X(0)},${Y(nov)} ${xm},${Y(nov+(hi-nov)*g)} ${xm},${Y(nov+(lo-nov)*g)}" fill="${YL}" opacity=".55"/>`;
-  s+=`<circle cx="${X(0)}" cy="${Y(nov)}" r="14" fill="${NV}"/>`;
-  if(k>.35){const a=E((k-.35)/.2); s+=`<text x="${X(1)+26}" y="${Y(hi)+10}" style="font:700 26px SM;fill:${INK};opacity:${a}">134,2</text><text x="${X(1)+26}" y="${Y(lo)+30}" style="font:700 26px SM;fill:${INK};opacity:${a}">128,5</text><text x="${(X(0)+X(1))/2}" y="${Y(hi)-40}" text-anchor="middle" style="font:700 26px SM;fill:${INK};opacity:${a}">ESPERADO SEM A DECISÃO</text>`;}
-  if(k>.55){const a=E((k-.55)/.2); s+=line([[X(0),Y(nov)],[X(1),Y(real)]],NV,7); s+=`<circle cx="${X(1)}" cy="${Y(real)}" r="18" fill="${NV}" opacity="${a}"/><text x="${X(1)}" y="${Y(lo)+130}" text-anchor="middle" style="font:800 46px SG;fill:${NV};opacity:${a}">real: 129,6</text>`;}
-  return s;
-}
-function did(k){ // esquema de diferença em diferenças
-  const X=i=>[L+120,(L+R)/2,R-120][i], Y=v=>B-(B-T)*v/10;
-  let s=`<line x1="${X(1)}" x2="${X(1)}" y1="${T}" y2="${B}" stroke="${INK}" stroke-width="3" stroke-dasharray="8 8"/><text x="${X(1)+14}" y="${T+30}" style="font:700 24px SM;fill:${INK}">DECISÃO</text>`;
-  const a=E(k/.4), b=E((k-.35)/.35);
-  s+=line([[X(0),Y(3)],[X(1),Y(4)],[X(1)+(X(2)-X(1))*a,Y(4+3*a)]],GR,7)+line([[X(0),Y(5)],[X(1),Y(6)],[X(1)+(X(2)-X(1))*a,Y(6+3*a+2.2*a)]],NV,7);
-  s+=`<text x="${X(0)}" y="${Y(5)-60}" style="font:700 26px SM;fill:${NV}">QUEM DECIDIU</text><text x="${X(0)}" y="${Y(3)+50}" style="font:700 26px SM;fill:#8A8F9C">QUEM NÃO DECIDIU</text>`;
-  if(b>0){ s+=line([[X(1),Y(6)],[X(2),Y(9)]],NV,4,"10 10"); s+=`<line x1="${X(2)+30}" x2="${X(2)+30}" y1="${Y(9)}" y2="${Y(11.2)}" stroke="${RD}" stroke-width="8" opacity="${b}"/><text x="${X(2)+10}" y="${Y(11.2)-24}" text-anchor="end" style="font:800 46px SG;fill:${RD};opacity:${b}">efeito</text>`;}
-  return s;
-}
-function end(k){const a=E(k/.4);return `<g opacity="${a}">`+line([[L+60,B-200],[ (L+R)/2,B-380],[R-60,B-300]],NV,7)+line([[(L+R)/2,B-380],[R-60,B-470]],NV,4,"10 10")+`<line x1="${R-40}" x2="${R-40}" y1="${B-300}" y2="${B-470}" stroke="${RD}" stroke-width="8"/></g>`}
+  const g=E(k/.35),xm=X(0)+(X(1)-X(0))*g;
+  s+=`<polygon points="${X(0)},${Y(nov)} ${xm},${Y(nov+(hi-nov)*g)} ${xm},${Y(nov+(lo-nov)*g)}" fill="${YL}" opacity=".6"/><circle cx="${X(0)}" cy="${Y(nov)}" r="14" fill="${NV}"/>`;
+  if(k>.35){const a=E((k-.35)/.2); s+=`<g opacity="${a}"><text x="${X(1)+24}" y="${Y(hi)+10}" style="font:700 28px SM;fill:${INK}">134,2</text><text x="${X(1)+24}" y="${Y(lo)+12}" style="font:700 28px SM;fill:${INK}">128,5</text><text x="${X(1)+24}" y="${Y(hi)-40}" style="font:700 22px SM;fill:#8A6A10">ESPERADO</text></g>`;}
+  if(k>.55){const a=E((k-.55)/.2); s+=`<g opacity="${a}">`+line([[X(0),Y(nov)],[X(1),Y(real)]],NV,7)+`<circle cx="${X(1)}" cy="${Y(real)}" r="18" fill="${NV}"/><text x="${X(1)+24}" y="${Y(lo)+80}" style="font:800 44px SG;fill:${NV}">real:</text><text x="${X(1)+24}" y="${Y(lo)+130}" style="font:800 44px SG;fill:${NV}">129,6</text></g>`;}
+  return s; }
+const G=[null,g1,g2,g3];
 window.render=t=>{
-  const i=S.findIndex(([a,b])=>t>=a&&t<b); const [a,b,step,tt,cap]=S[i<0?S.length-1:i]; const k=(t-a)/(b-a);
-  const fadeIn=E((t-a)/.5), fadeOut=i==S.length-1?1:1-E((t-(b-.35))/.35), o=fadeIn*fadeOut;
-  for(const id of ['step','tt','cap']) document.getElementById(id).style.opacity=o;
-  const big=(i==0||i==4||i==5); document.getElementById('tt').style.fontSize=big?'96px':'72px'; document.getElementById('tt').style.top=big?'600px':'300px'; document.getElementById('step').style.top=big?'550px':'250px'; document.getElementById('cap').style.top=big?'1060px':'1400px'; document.getElementById('cap').style.fontSize=big?'48px':'40px';
-  document.getElementById('step').textContent=step; document.getElementById('tt').textContent=tt; document.getElementById('cap').innerHTML=cap;
-  let s=''; if(false) s=`<g opacity="${o}">`+line([[L+60,B-200],[(L+R)/2,B-380]],NV,7)+line([[(L+R)/2,B-380],[(L+R)/2+(R-60-(L+R)/2)*E(k/.6),B-380-90*E(k/.6)]],NV,7)+line([[(L+R)/2,B-380],[(L+R)/2+(R-60-(L+R)/2)*E((k-.3)/.6),B-380+80*E((k-.3)/.6)]],GR,7,"14 12")+`<g opacity="${E((k-.6)/.2)}"><text x="${R-60}" y="${B-410}" text-anchor="end" style="font:700 24px SM;fill:${NV}">REAL</text><text x="${R-60}" y="${B-250}" text-anchor="end" style="font:700 24px SM;fill:#8A8F9C">SEM A DECISÃO</text></g></g>`;
-  if(i==1) s=`<g opacity="${o}">`+chart2025(E(k/.55),{dec:k>.55})+`</g>`;
-  if(i==2) s=`<g opacity="${o}">`+bars(k)+`</g>`;
-  if(i==3) s=`<g opacity="${o}">`+fan(k)+`</g>`;
-  
-  
-  st.innerHTML=s;
-  document.getElementById('src').style.opacity=(i>=1&&i<=3)?o:0;
+  S.forEach(([a,b],i)=>{const el=document.getElementById('s'+i); const last=i==S.length-1;
+    const o=E((t-a)/.45)*(last?1:1-E((t-(b-.35))/.35)); el.style.opacity=(t>=a-.01&&t<b+.01)?o:0;
+    el.style.transform=`translateY(${(1-E((t-a)/.5))*24}px)`;
+    if(G[i]&&t>=a&&t<b) el.querySelector('svg.g').innerHTML=G[i]((t-a)/(b-a));});
+  document.getElementById('top').style.opacity=t<37?1:0;
 };
 render(0);
 </script></body></html>
