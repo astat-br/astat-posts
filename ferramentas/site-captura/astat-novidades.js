@@ -24,7 +24,7 @@
       '<input type="hidden" name="origem" value="' + origem + '">' +
       '<input type="text" name="nome" placeholder="Seu nome (opcional)" autocomplete="name" aria-label="Seu nome (opcional)">' +
       '<input type="email" name="email" placeholder="Seu email" required autocomplete="email" aria-label="Seu email">' +
-      '<label class="anv-ck"><input type="checkbox" name="aceite" value="1" required> Aceito receber emails da Astat. Saio quando quiser.</label>' +
+      '<label class="anv-ck"><input type="checkbox" name="aceite" value="1" required> Aceito receber emails da Astat.</label>' +
       '<button class="anv-ok" type="submit">Quero receber</button><p class="anv-msg" role="status"></p>';
   }
   function ligar(form, depois) {
