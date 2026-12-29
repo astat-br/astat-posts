@@ -1,14 +1,15 @@
-O Plano Piloto tem 7 de cada 100 moradores do Distrito Federal. E recebe 35 de cada 100 moradores do DF que trabalham.
+Quão centralizado é o trabalho no Distrito Federal? A Astat mediu com os microdados da PDAD-A 2024, do IPEDF.
 
-A Astat usou os microdados da PDAD-A 2024, do IPEDF, para medir, em cada região administrativa, a parte dos moradores que trabalharam no último mês e têm o trabalho principal no Plano Piloto, com os pesos da pesquisa.
+• 51 de cada 100 moradores do DF que trabalham têm o trabalho principal em outra região administrativa.
+• De cada 100 que saem da própria região, 55 vão para o Plano Piloto.
+• Taguatinga é o 2º destino, com 10 de cada 100. Depois vêm Águas Claras e Ceilândia, com cerca de 4 cada.
+• Em número: cerca de 360 mil pessoas trabalham no Plano Piloto vindas de outras regiões; em Taguatinga, cerca de 64 mil.
 
-• No Lago Norte, 59 de cada 100.
-• No Sol Nascente/Pôr do Sol e na Fercal, 16 e 17 de cada 100.
-• Em Brazlândia, 53 de cada 100 trabalham na própria região; em Taguatinga, Planaltina e Gama, 48.
+O 2º polo recebe menos de um quinto do que recebe o 1º. Ao mesmo tempo, regiões como Brazlândia (53 de cada 100), Taguatinga, Planaltina e Gama (48) mantêm boa parte dos moradores trabalhando perto de casa.
 
-Para quem planeja comércio, transporte ou serviços públicos, o lugar onde as pessoas passam o dia conta tanto quanto o lugar onde moram.
+Para quem planeja transporte, comércio ou serviços públicos, onde as pessoas passam o dia conta tanto quanto onde moram.
 
-Limites: margem de 3 a 5 pontos na maioria das regiões, então valores próximos podem estar empatados. Quem mora no Entorno e trabalha no DF não entra na conta.
+Limites: margem de 3 a 5 pontos na maioria das regiões. Quem mora no Entorno e trabalha no DF não entra na conta, o que deixa o peso do Plano Piloto ainda subestimado.
 
 Fonte: IPEDF, PDAD-A 2024, microdados. Elaboração: Astat.
 
