@@ -1,0 +1,317 @@
+[
+{
+"ra": "Águas Claras",
+"cod": 5320,
+"plano": 43.4,
+"mplano": 4.8,
+"propria": 27.4,
+"mprop": 4.3,
+"fichas": 312
+},
+{
+"ra": "Recanto das Emas",
+"cod": 5315,
+"plano": 19.1,
+"mplano": 3.7,
+"propria": 31.8,
+"mprop": 4.5,
+"fichas": 307
+},
+{
+"ra": "Sobradinho II",
+"cod": 5326,
+"plano": 38.1,
+"mplano": 4.0,
+"propria": 35.7,
+"mprop": 3.9,
+"fichas": 435
+},
+{
+"ra": "São Sebastião",
+"cod": 5314,
+"plano": 21.5,
+"mplano": 3.2,
+"propria": 42.3,
+"mprop": 3.7,
+"fichas": 565
+},
+{
+"ra": "Taguatinga",
+"cod": 5303,
+"plano": 24.0,
+"mplano": 4.1,
+"propria": 48.1,
+"mprop": 5.1,
+"fichas": 304
+},
+{
+"ra": "Plano Piloto",
+"cod": 5301,
+"plano": 83.5,
+"mplano": 2.1,
+"propria": 0.0,
+"mprop": 0.0,
+"fichas": 1203
+},
+{
+"ra": "Sobradinho",
+"cod": 5305,
+"plano": 36.2,
+"mplano": 3.9,
+"propria": 36.5,
+"mprop": 4.1,
+"fichas": 428
+},
+{
+"ra": "Varjão",
+"cod": 5323,
+"plano": 32.8,
+"mplano": 4.4,
+"propria": 22.6,
+"mprop": 4.1,
+"fichas": 345
+},
+{
+"ra": "Fercal",
+"cod": 5331,
+"plano": 16.9,
+"mplano": 3.7,
+"propria": 46.7,
+"mprop": 5.1,
+"fichas": 267
+},
+{
+"ra": "Park Way",
+"cod": 5324,
+"plano": 49.7,
+"mplano": 5.0,
+"propria": 22.3,
+"mprop": 4.3,
+"fichas": 309
+},
+{
+"ra": "Brazlândia",
+"cod": 5304,
+"plano": 23.2,
+"mplano": 4.4,
+"propria": 53.4,
+"mprop": 5.2,
+"fichas": 255
+},
+{
+"ra": "Planaltina",
+"cod": 5306,
+"plano": 26.2,
+"mplano": 3.8,
+"propria": 47.9,
+"mprop": 4.4,
+"fichas": 354
+},
+{
+"ra": "Arapoanga",
+"cod": 5334,
+"plano": 34.5,
+"mplano": 4.2,
+"propria": 22.6,
+"mprop": 4.0,
+"fichas": 365
+},
+{
+"ra": "Núcleo Bandeirante",
+"cod": 5308,
+"plano": 28.4,
+"mplano": 4.3,
+"propria": 25.6,
+"mprop": 4.5,
+"fichas": 304
+},
+{
+"ra": "Arniqueira",
+"cod": 5333,
+"plano": 20.1,
+"mplano": 3.0,
+"propria": 25.7,
+"mprop": 3.5,
+"fichas": 507
+},
+{
+"ra": "Lago Sul",
+"cod": 5316,
+"plano": 50.4,
+"mplano": 5.0,
+"propria": 19.4,
+"mprop": 3.9,
+"fichas": 300
+},
+{
+"ra": "Riacho Fundo II",
+"cod": 5321,
+"plano": 29.1,
+"mplano": 4.1,
+"propria": 19.7,
+"mprop": 3.6,
+"fichas": 326
+},
+{
+"ra": "Gama",
+"cod": 5302,
+"plano": 31.6,
+"mplano": 5.0,
+"propria": 47.8,
+"mprop": 5.3,
+"fichas": 266
+},
+{
+"ra": "Candangolândia",
+"cod": 5319,
+"plano": 42.0,
+"mplano": 5.3,
+"propria": 30.5,
+"mprop": 5.1,
+"fichas": 292
+},
+{
+"ra": "Água Quente",
+"cod": 5335,
+"plano": 26.2,
+"mplano": 4.6,
+"propria": 26.3,
+"mprop": 4.8,
+"fichas": 285
+},
+{
+"ra": "Jardim Botânico",
+"cod": 5327,
+"plano": 43.3,
+"mplano": 4.5,
+"propria": 22.2,
+"mprop": 3.9,
+"fichas": 336
+},
+{
+"ra": "Sudoeste e Octogonal",
+"cod": 5322,
+"plano": 47.7,
+"mplano": 4.9,
+"propria": 36.0,
+"mprop": 4.8,
+"fichas": 328
+},
+{
+"ra": "SCIA/Estrutural",
+"cod": 5325,
+"plano": 20.9,
+"mplano": 3.4,
+"propria": 31.2,
+"mprop": 3.9,
+"fichas": 561
+},
+{
+"ra": "Cruzeiro",
+"cod": 5311,
+"plano": 47.2,
+"mplano": 5.0,
+"propria": 26.9,
+"mprop": 4.5,
+"fichas": 300
+},
+{
+"ra": "Vicente Pires",
+"cod": 5330,
+"plano": 22.3,
+"mplano": 3.8,
+"propria": 35.0,
+"mprop": 4.9,
+"fichas": 511
+},
+{
+"ra": "Itapoã",
+"cod": 5328,
+"plano": 29.2,
+"mplano": 4.6,
+"propria": 29.5,
+"mprop": 4.4,
+"fichas": 306
+},
+{
+"ra": "SIA",
+"cod": 5329,
+"plano": 26.9,
+"mplano": 6.5,
+"propria": 40.6,
+"mprop": 8.6,
+"fichas": 129
+},
+{
+"ra": "Paranoá",
+"cod": 5307,
+"plano": 29.6,
+"mplano": 3.8,
+"propria": 27.4,
+"mprop": 4.2,
+"fichas": 348
+},
+{
+"ra": "Lago Norte",
+"cod": 5318,
+"plano": 58.9,
+"mplano": 4.6,
+"propria": 28.6,
+"mprop": 4.3,
+"fichas": 321
+},
+{
+"ra": "Sol Nascente/Pôr do Sol",
+"cod": 5332,
+"plano": 16.3,
+"mplano": 3.9,
+"propria": 14.6,
+"mprop": 3.6,
+"fichas": 280
+},
+{
+"ra": "Samambaia",
+"cod": 5312,
+"plano": 24.6,
+"mplano": 3.6,
+"propria": 34.5,
+"mprop": 4.0,
+"fichas": 390
+},
+{
+"ra": "Santa Maria",
+"cod": 5313,
+"plano": 41.1,
+"mplano": 4.2,
+"propria": 25.5,
+"mprop": 3.9,
+"fichas": 362
+},
+{
+"ra": "Guará",
+"cod": 5310,
+"plano": 42.4,
+"mplano": 5.3,
+"propria": 22.5,
+"mprop": 4.4,
+"fichas": 291
+},
+{
+"ra": "Riacho Fundo",
+"cod": 5317,
+"plano": 29.1,
+"mplano": 3.6,
+"propria": 27.9,
+"mprop": 3.7,
+"fichas": 462
+},
+{
+"ra": "Ceilândia",
+"cod": 5309,
+"plano": 21.6,
+"mplano": 3.4,
+"propria": 39.0,
+"mprop": 4.2,
+"fichas": 429
+}
+]
