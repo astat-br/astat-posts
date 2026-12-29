@@ -24,3 +24,10 @@ São Paulo e Rio desde 2012; Belo Horizonte desde dez/2013; Porto Alegre desde d
 - Tarifa = TUSD + TE, em R$ por kWh.
 - Distribuidora de cada capital atribuída pela área de concessão.
 - Limites: sem ICMS, PIS/Cofins e bandeira tarifária. A conta que a loja paga é maior; o ICMS muda por estado.
+
+## Salário de admissão no comércio, arquivo salario_admissao_comercio_ago-out2026.csv
+
+- Fonte: Ministério do Trabalho e Emprego, microdados do Novo Caged (CAGEDMOV), agosto, setembro e outubro de 2026.
+- Recorte: admissões (saldo = +1) na seção G da CNAE (comércio), no município da capital, jornada de 40 a 44 horas, sem trabalho intermitente e sem aprendiz, salário entre 0,3 e 150 salários mínimos (R$ 1.621).
+- Mediana e média do salário contratual de admissão, em R$ correntes.
+- Limites: é o salário de quem foi contratado, não o de quem já trabalha; sem encargos (INSS patronal, FGTS, 13º, férias). Os arquivos de declarações fora do prazo e de exclusões (CAGEDFOR, CAGEDEXC) não foram somados.
