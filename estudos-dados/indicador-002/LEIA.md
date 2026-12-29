@@ -16,3 +16,11 @@ São Paulo e Rio desde 2012; Belo Horizonte desde dez/2013; Porto Alegre desde d
 - São preços de anúncios de novos aluguéis na internet (ZAP), não contratos fechados nem reajustes de contratos em vigor.
 - Os preços mensais são médias móveis de 3 meses.
 - Só 10 cidades: para as outras capitais e municípios não há aluguel comercial nessa fonte.
+
+## Tarifa de energia comercial (ANEEL), arquivo tarifa_energia_comercial_b3_2026-12.csv
+
+- Fonte: ANEEL, dados abertos, tarifas homologadas das distribuidoras (baixado em 28/12/2026).
+- Recorte: subgrupo B3 (baixa tensão, comercial, serviços e outras), modalidade convencional, tarifa de aplicação, vigente em 28/12/2026.
+- Tarifa = TUSD + TE, em R$ por kWh.
+- Distribuidora de cada capital atribuída pela área de concessão.
+- Limites: sem ICMS, PIS/Cofins e bandeira tarifária. A conta que a loja paga é maior; o ICMS muda por estado.
