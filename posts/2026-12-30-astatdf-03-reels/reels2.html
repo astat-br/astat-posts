@@ -11,7 +11,7 @@ body{width:1080px;height:1920px;overflow:hidden;background:#fff;color:#141414;fo
 .step{position:absolute;left:80px;top:260px;font:700 24px SM;letter-spacing:.06em;text-transform:uppercase;color:#0B4D35}
 .tt{position:absolute;left:80px;right:80px;top:310px;font-weight:800;font-size:70px;letter-spacing:-.045em;line-height:1.02;color:#141414}
 .cap{position:absolute;left:80px;right:80px;font-size:40px;line-height:1.3;color:#33384A}.cap b{color:#141414}
-.src{position:absolute;left:80px;right:80px;top:1530px;font:400 20px SM;color:#5E6372}
+.src{position:absolute;left:80px;right:80px;top:1540px;font:400 20px SM;color:#5E6372}
 svg text{font-family:SG}
 .ax{font:700 22px SM;fill:#5E6372}
 </style></head><body>
@@ -51,12 +51,12 @@ const E=t=>t<0?0:t>1?1:t*t*(3-2*t);
 const S=[[0,5.5],[5.5,11],[11,18],[18,24],[24,29],[29,33]];
 // pessoinha: cabeça e tronco
 const person=(x,y,c)=>`<circle cx="${x}" cy="${y-22}" r="13" fill="${c}"/><path d="M${x-20},${y+22} Q${x-20},${y-4} ${x},${y-4} Q${x+20},${y-4} ${x+20},${y+22} Z" fill="${c}"/>`;
-function grade(k,n,from){ let s=''; const x0=140,y0=660,dx=84,dy=82;
+function grade(k,n,from){ let s=''; const x0=140,y0=690,dx=84,dy=82;
   const m=from+(n-from)*E((k-.15)/.45);
   for(let i=0;i<100;i++){const r=Math.floor(i/10),c=i%10; const on=i<Math.round(m);
     s+=person(x0+c*dx,y0+r*dy,on?VG:GR);}
   const a=E((k-.55)/.15);
-  s+=`<text x="540" y="1500" text-anchor="middle" opacity="${a}" style="font:800 64px SG;fill:${VG}">${n} em 100</text>`;
+  s+=`<text x="540" y="1510" text-anchor="middle" opacity="${a}" style="font:800 64px SG;fill:${VG}">${n} em 100</text>`;
   return s; }
 function barras(k,rows,hi,cor,big){ let s=''; const x0=80,w=big?700:560,y0=600,h=92,mx=big?55:60;
   rows.forEach(([nm,v],i)=>{ const g=E((k-.08-i*.05)/.3), y=y0+i*h, c=i==hi?cor:"#7FB896";
